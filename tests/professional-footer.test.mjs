@@ -50,7 +50,7 @@ test('Six localization maps update all footer keys without altering the rest of 
   assert.ok(js.includes(key+':'),key+' translation missing');
  }
 });
-test('Navy Home footer works on mobile and is cached offline',()=>{
+test('Home footer keeps its content, translations and offline copy',()=>{
  assert.match(css,/body\.torre-home footer\.footer\.footer-pro/);
  assert.match(css,/background:var\(--ac-ink,#10244B\)!important/);
  assert.match(markup,/data-footer="feedback">Invia un suggerimento/);
@@ -59,8 +59,8 @@ test('Navy Home footer works on mobile and is cached offline',()=>{
  assert.match(css,/focus-visible/);
  assert.match(css,/prefers-reduced-motion/);
  assert.doesNotMatch(css,/background:\s*#F58A17/i);
+ assert.ok(home.includes('footer-professional-2026.js'),'footer translations missing from Home');
  for(const name of ['footer-professional-2026.css','footer-professional-2026.js']) {
-  assert.ok(home.includes(name),name+' missing from Home');
   assert.ok(sw.includes('./'+name),name+' missing from service worker cache');
  }
  assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);

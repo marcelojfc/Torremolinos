@@ -7,6 +7,7 @@
 > Non sovrapporre testo alle fotografie; titolo, data, crediti, etichette e provenienza AI devono stare nel contenuto esterno all'immagine.
 > La Hero deve conservare la fotografia originale, con titolo e CTA all'esterno; mantenere tutte le funzioni esistenti e la localizzazione ES/EN/IT/DE/FR/RU.
 > La sezione Sound è una card compatta, controlli audio reali e link secondari accessibili.
+> Dal 21 dicembre 2026 la Home usa un solo foglio, `home-2027.css`, e `home-2027.js` per la sezione «Oggi» (ora locale, alba e tramonto calcolati nel browser). I fogli precedenti restano solo alle pagine interne: **non ricollegarli alla Home**.
 > I vecchi vincoli di verde/arancione descritti sotto restano materiale storico per le pagine interne non ancora migrate: **non ripristinarli sulla Home**.
 > Questo documento registra una direzione visiva approvata, non l'autorizzazione al merge o al go-live.
 

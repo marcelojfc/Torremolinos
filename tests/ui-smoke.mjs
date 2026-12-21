@@ -104,21 +104,17 @@ try{
     });
     assert.equal(heroSurface.background,'rgb(255, 255, 255)','legacy green hero remains at '+width);
     assert.equal(heroSurface.headingBg,'rgb(255, 255, 255)','hero heading still has a tinted panel at '+width);
-    await page.waitForFunction(()=>{
-      const main=document.querySelector('body.torre-home main#main');
-      const boundary=document.querySelector('#clean-access');
-      const expected=Math.ceil(boundary.getBoundingClientRect().bottom-main.getBoundingClientRect().top+1);
-      return Math.abs(parseFloat(getComputedStyle(main).getPropertyValue('--review-start'))-expected)<=1;
-    });
-    const canvas=await page.locator('main#main').evaluate(el=>getComputedStyle(el).backgroundImage);
-    assert.ok(canvas.includes('rgb(255, 255, 255)')&&canvas.includes('rgb(244, 239, 230)'),'white/sand canvas lost at '+width);
-    assert.ok(heroSurface.height<800,'hero retained legacy giant min-height at '+width);
+    assert.equal(await page.evaluate(()=>getComputedStyle(document.body).backgroundColor),'rgb(255, 255, 255)','Home ground must be white at '+width);
+    const light=await page.evaluate(()=>({hidden:document.querySelector('#today').hidden,time:document.querySelector('#today .today-time')?.textContent,link:document.querySelector('#today .today-link')?.getAttribute('href')}));
+    assert.equal(light.hidden,false,'daylight section missing at '+width);
+    assert.match(light.time,/^\d{2}:\d{2}$/);assert.ok(light.link);
+    assert.ok(heroSurface.height<1250,'opening grew beyond its composition at '+width+': '+heroSurface.height);
     if(width===1440)assert.equal(heroSurface.navVisible,5,'desktop primary navigation lost two destinations');
     const cleanScenes=await page.evaluate(()=>({
       nogalera:getComputedStyle(document.querySelector('.nogalera-feature-copy')).backgroundColor,
       prideRemoved:!document.querySelector('#pride'),heritageLinks:document.querySelectorAll('.review-nogalera-stories a').length
     }));
-    assert.equal(cleanScenes.nogalera,'rgb(16, 36, 75)','review navy Nogalera surface at '+width);
+    assert.equal(cleanScenes.nogalera,'rgb(9, 107, 203)','La Nogalera is the one field of colour at '+width);
     assert.ok(cleanScenes.prideRemoved,'redundant Open to all remains at '+width);
     assert.equal(cleanScenes.heritageLinks,2,'missing LGBTQ+ history links at '+width);
     const editorialPolish=await page.evaluate(()=>{
@@ -132,7 +128,7 @@ try{
     });
     assert.ok(editorialPolish.galleryBannerRemoved,'redundant AI Gallery banner remains at '+width);
     assert.equal(editorialPolish.galleryCount,3,'documentary Gallery must contain three photos at '+width);
-    assert.ok(editorialPolish.soundHeight<(width<=950?650:width<=1100?430:365),'Sound did not become compact at '+width+' ('+Math.round(editorialPolish.soundHeight)+'px)');
+    assert.ok(editorialPolish.soundHeight<(width<=760?760:600),'Sound did not become compact at '+width+' ('+Math.round(editorialPolish.soundHeight)+'px)');
     if(width>=1024){
       const photoFill=await page.evaluate(()=>{
         const root=document.querySelector('#sound .music-shell')?.getBoundingClientRect();
@@ -153,10 +149,10 @@ try{
         music:musicTitle?getComputedStyle(musicTitle).color:null,
         nogalera:nogaleraTitle?getComputedStyle(nogaleraTitle).color:null,
         photos:document.querySelectorAll('#cards .place-photo').length,
-        craftCss:[...document.styleSheets].some(sheet=>sheet.href?.includes('craft-finish.css'))
+        sheets:[...document.styleSheets].filter(sheet=>sheet.href).map(sheet=>new URL(sheet.href).pathname)
       };
     });
-    assert.equal(whiteCraft.footer,'rgb(16, 36, 75)','Home footer navy at '+width);
+    assert.equal(whiteCraft.footer,'rgb(244, 248, 252)','Home footer tint at '+width);
 
     const footerPro = await page.evaluate(() => {
       const footer=document.querySelector('#site-footer');
@@ -176,7 +172,7 @@ try{
       };
     });
     assert.equal(footerPro.exists,true,'professional footer missing at '+width);
-    assert.equal(footerPro.surface,'rgb(16, 36, 75)','Home footer navy at '+width);
+    assert.equal(footerPro.surface,'rgb(244, 248, 252)','Home footer tint at '+width);
     assert.equal(footerPro.cols,3,'footer must have three grouped link columns at '+width);
     assert.ok(footerPro.buttons>=17,'footer navigation links missing at '+width);
     assert.ok(footerPro.logoReady,'footer brand mark not loaded at '+width);
@@ -198,8 +194,8 @@ try{
       });
     }
 
-    assert.equal(whiteCraft.music,'rgb(244, 239, 230)','Sound title must use sand on navy at '+width);
-    assert.equal(whiteCraft.nogalera,'rgb(244, 239, 230)','Nogalera title must use sand on navy at '+width);
+    assert.equal(whiteCraft.music,'rgb(16, 36, 75)','Sound title must be ink at '+width);
+    assert.equal(whiteCraft.nogalera,'rgb(255, 255, 255)','Nogalera title must be white on blue at '+width);
     assert.equal(whiteCraft.photos,6,'Home must show six featured places at '+width);
 
     const premium=await page.evaluate(()=>{
@@ -214,7 +210,6 @@ try{
       const bridge=css('#useful .infocard:first-child'),bridgeText=css('#useful .infocard:first-child h3'),
         agenda=css('.agenda-home'),music=css('.music-shell'),gallery=css('.gallery-feature');
       return {
-        v6:[...document.styleSheets].some(x=>x.href?.includes('product-v6.css')),
         bridgeBg:bridge?.backgroundColor,bridgeText:bridgeText?.color,
         agendaBg:agenda?.backgroundColor,musicBg:music?.backgroundColor,
         galleryImg:touch('#photodiary figure img'),musicCover:touch('.music-album-art:not([hidden])')||touch('.music-album-fallback:not([hidden])'),
@@ -223,18 +218,17 @@ try{
         galleryBg:gallery?.backgroundColor
       };
     });
-    assert.ok(premium.v6,'product v6 stylesheet missing at '+width);
     assert.equal(premium.bridgeBg,'rgb(255, 255, 255)','airport card retained neutral tone at '+width);
     assert.equal(premium.bridgeText,'rgb(16, 36, 75)','editorial bridge text must be legible at '+width);
-    assert.equal(premium.agendaBg,'rgb(244, 239, 230)','review sand agenda at '+width);
-    assert.equal(premium.musicBg,'rgb(16, 36, 75)','review navy Sound at '+width);
+    assert.equal(premium.agendaBg,'rgba(0, 0, 0, 0)','agenda sits on the white ground at '+width);
+    assert.equal(premium.musicBg,'rgb(244, 248, 252)','Sound tint at '+width);
     assert.ok(premium.galleryImg?.h>=100,'gallery image collapsed at '+width);
     assert.ok(premium.agendaNoPhoto,'agenda must not contain photos at '+width);
     assert.ok(premium.agendaCards<=3,'agenda card limit '+width);
     assert.ok(premium.musicCover?.h>=100,'music artwork collapsed at '+width);
     assert.ok(parseFloat(premium.ctaRadius)>=20,'action lost pill shape at '+width);
 
-    assert.ok(whiteCraft.craftCss,'craft stylesheet missing at '+width);
+    assert.deepEqual(whiteCraft.sheets,['/home-2027.css'],'Home must load exactly one stylesheet at '+width);
 
     // V7: test actual layout relationships instead of just color tokens.
     const v7=await page.evaluate(()=>{
@@ -244,18 +238,16 @@ try{
         const p=box(a),n=box(b);
         return p&&n?Math.round(n.top-p.bottom):null;
       };
-      const stylesheet=[...document.styleSheets].some(sheet=>sheet.href?.includes('narrative-v7.css'));
       const sourceCards=q('#cards'),figs=[...document.querySelectorAll('#photodiary .photo-diary-grid figure img')];
       const featured=q('#stories .magazine-card.primary'),small=q('#stories .magazine-card:not(.primary)');
       const action=q('#loadMap'),aCss=action&&getComputedStyle(action);
       const rail=q('.v7-rail-controls');
       return {
-        stylesheet,
         spaceDiscover:gap('#discover','#explore'),
         spaceExplore:gap('#explore','.nogalera-feature'),
-        spaceSound:gap('#clean-access','#sound'),
+        spaceSound:gap('#stories','#sound'),
         spaceStories:gap('#photodiary','#stories'),
-        spaceAgenda:gap('#stories','#agenda-home'),
+        spaceAgenda:gap('#clean-access','#agenda-home'),
         photoLead:figs[0]?.getBoundingClientRect().height||0,
         photoDetail:figs[1]?.getBoundingClientRect().height||0,
         sourceWidth:sourceCards?.scrollWidth||0,
@@ -268,23 +260,20 @@ try{
         ctaRadius:aCss?.borderTopLeftRadius||null
       };
     });
-    assert.ok(v7.stylesheet,'v7 final stylesheet absent at '+width);
 
     const daylight=await page.evaluate(()=>{
       const color=sel=>getComputedStyle(document.querySelector(sel)).backgroundColor;
-      const sheet=[...document.styleSheets].some(x=>x.href?.includes('luminosity-v8.css'));
       return {
-        sheet,discover:color('#discover'),explore:color('#explore'),
+        discover:color('#discover'),explore:color('#explore'),
         stories:color('#stories'),photos:color('#photodiary'),useful:color('#useful'),
         christmas:!!document.querySelector('#stories .l8-season-promo'),storyCount:document.querySelectorAll('#stories .magazine-card').length,removedExtras:!document.querySelector('#stories .magazine-extra,.directory-teaser')
       };
     });
-    assert.ok(daylight.sheet,'v8 daylight style missing at '+width);
-    assert.equal(daylight.discover,'rgb(244, 239, 230)','discovery review sand canvas');
-    assert.equal(daylight.explore,'rgb(244, 239, 230)','explore review sand canvas');
-    assert.equal(daylight.stories,'rgb(244, 239, 230)','stories review sand canvas');
-    assert.equal(daylight.photos,'rgb(244, 239, 230)','local lens review sand canvas');
-    assert.equal(daylight.useful,'rgb(244, 239, 230)','utilities review sand canvas');
+    assert.equal(daylight.discover,'rgba(0, 0, 0, 0)','discover must sit on the white ground');
+    assert.equal(daylight.explore,'rgba(0, 0, 0, 0)','explore must sit on the white ground');
+    assert.equal(daylight.stories,'rgba(0, 0, 0, 0)','stories must sit on the white ground');
+    assert.equal(daylight.photos,'rgba(0, 0, 0, 0)','photos must sit on the white ground');
+    assert.equal(daylight.useful,'rgba(0, 0, 0, 0)','useful must sit on the white ground');
     assert.ok(daylight.christmas,'Christmas editorial feature missing at '+width);
     assert.equal(daylight.storyCount,3,'Stories article count '+width);
     assert.ok(daylight.removedExtras,'redundant seasonal/dining content '+width);
@@ -295,7 +284,7 @@ try{
     })){
       assert.ok(value>=(key==='sound'?18:50),'chapters visually stuck together at '+width+' '+key+' '+value+'px');
     }
-    assert.ok(Math.abs(v7.photoLead-v7.photoDetail)<=2,'gallery strip images must have equal height at '+width);
+    if(width>760)assert.ok(v7.photoLead>v7.photoDetail*1.5,'the gallery needs one dominant picture at '+width);
     assert.ok(v7.actions>=5,'coordinated arrows missing at '+width);
     assert.ok(v7.reading,'scroll progress indicator absent at '+width);
     assert.ok(parseFloat(v7.ctaRadius)>20,'oval CTA lost at '+width);
@@ -303,7 +292,7 @@ try{
       assert.ok(v7.sourceWidth>v7.viewerWidth+80,'native places rail missing at '+width);
       assert.equal(v7.rail,'flex','thumb rail controls hidden at '+width);
     }else if(width>=1200){
-      assert.ok(v7.featureWidth>v7.storyWidth*1.5,'editorial story spotlight not larger at '+width);
+      assert.ok(v7.featureWidth>v7.storyWidth*1.3,'editorial story spotlight not larger at '+width);
     }
 
     assert.deepEqual(await titleAudit(page),[],'headings ending with periods at '+width);
@@ -317,7 +306,7 @@ try{
     });
     assert.deepEqual(ctas.gallery,{text:'rgb(255, 255, 255)',bg:'rgb(9, 107, 203)'},'gallery contrast '+width);
     assert.deepEqual(ctas.feedback,{text:'rgb(255, 255, 255)',bg:'rgb(9, 107, 203)'},'feedback CTA contrast '+width);
-    assert.equal(ctas.credit?.text,'rgb(244, 239, 230)','Sound credit must be outside photo and strongly legible at '+width);
+    assert.equal(ctas.credit?.text,'rgb(70, 85, 122)','Sound credit must be outside photo and legible at '+width);
     if(width===390||width===1440){
       // Full-page screenshots do not automatically reveal lazy images. Simulate
       // a real visitor scrolling through the whole catalog, then validate.
