@@ -47,13 +47,12 @@ test('product microcopy includes all six supported languages', () => {
   ['es','en','it','de','fr','ru'].forEach(l => assert.ok(i18n.includes('\n ' + l + ':{'), l + ' missing'));
 });
 
-test('four-colour identity, motion preferences, and correct application order', () => {
+test('four-colour identity, and motion preferences', () => {
   for(const hex of ['#FFFFFF','#111111','#F58A17','#16865A'])assert.ok(css.includes(hex));
   const colors=[...new Set([...css.matchAll(/#[\da-fA-F]{3,8}(?![\da-fA-F])/g)].map(x=>x[0].toUpperCase()))];
   colors.forEach(c=>assert.ok(['#FFFFFF','#111111','#F58A17','#16865A','#FFF'].includes(c),'unapproved color '+c));
   assert.doesNotMatch(css, /(?:linear|radial)-gradient\(/);
   assert.match(css,/prefers-reduced-motion/);
-  assert.ok(html.indexOf('href="design-system-2026.css"')>html.indexOf('href="coastal-light.css"'));
 });
 
 test('PWA updates include product styles and approved theme', () => {
@@ -71,7 +70,7 @@ test('destination pages share the design system', () => {
 
 
 test('new Apple product layer is loaded last on every destination', () => {
-  const paths=['index.html','agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html'];
+  const paths=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html'];
   paths.forEach(path=>{
     const source=file(path);
     assert.match(source,/apple-premium\.css/,path+' premium CSS missing');
@@ -134,7 +133,7 @@ test('offline cache contains the modern UI and two actual hero photographs', () 
 
 
 test('craft refinements are last, consistent, and offline-available',()=>{
-  const sections=['index.html','agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html'];
+  const sections=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html'];
   const craft=file('craft-refinement.css');
   for(const path of sections){
     const page=file(path);
@@ -187,8 +186,8 @@ test('all static section headings are punctuation-free at source',()=>{
 });
 
 
-test('commercial experience is consistently loaded last across 21 public entrypoints',()=>{
-  const paths=['index.html','agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html',
+test('commercial experience is consistently loaded last across 20 inner public entrypoints',()=>{
+  const paths=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html',
     'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html','legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',
     'legal/editorial-policy.html','legal/event-source-policy.html','legal/ai-transparency.html','legal/copyright-credits.html',
     'stories/torremolinos-mucho-mas-que-sol-y-playa.html','stories/la-nogalera-donde-la-noche-tiene-historia.html',
@@ -242,7 +241,7 @@ test('commercial stylesheet is present in offline shell',()=>{
 
 
 test('v6 product scenes load last on every published page',()=>{
- const pages=['index.html','agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html',
+ const pages=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html',
  'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html','legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',
  'legal/editorial-policy.html','legal/event-source-policy.html','legal/ai-transparency.html','legal/copyright-credits.html',
  'stories/torremolinos-mucho-mas-que-sol-y-playa.html','stories/la-nogalera-donde-la-noche-tiene-historia.html',
@@ -283,7 +282,7 @@ test('v6 offline shell includes its stylesheet and original supplied hero',()=>{
 
 
 test('v7 narrative system is loaded last on all core and editorial pages',()=>{
- const pages=['index.html','agenda/index.html','comer/index.html','gallery/index.html',
+ const pages=['agenda/index.html','comer/index.html','gallery/index.html',
  'listen/index.html','stories/index.html','explore/la-nogalera/index.html',
  'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html',
  'legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',
@@ -356,7 +355,7 @@ test('v8 daylight section families, tactile hover and accessible motion fallback
  new Script(js,{filename:'luminosity-v8.js'});
 });
 test('v8 loads after v7 on all public pages, and narrative asset cached offline',()=>{
- const pages=['index.html','agenda/index.html','comer/index.html','gallery/index.html',
+ const pages=['agenda/index.html','comer/index.html','gallery/index.html',
    'listen/index.html','stories/index.html','explore/la-nogalera/index.html',
    'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html',
    'legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',

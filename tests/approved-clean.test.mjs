@@ -5,11 +5,11 @@ import vm from 'node:vm';
 const read=x=>readFileSync(new URL('../'+x,import.meta.url),'utf8');
 const page=read('index.html'),css=read('approved-clean-2026.css'),
  script=read('approved-clean-2026.js'),sw=read('service-worker.js');
-test('approved clean Home has four real navigation cards and the compact audio section directly afterwards',()=>{
+test('approved clean Home has four real navigation cards, dates before places, and one compact audio section',()=>{
  assert.equal((page.match(/class="approved-feature-card"/g)||[]).length,4);
  for(const ref of ['href="comer/"','href="agenda/"','href="gallery/"','href="stories/"'])assert.ok(page.includes(ref),ref);
- assert.ok(page.indexOf('id="clean-access"')<page.indexOf('id="sound"'));
- assert.ok(page.indexOf('id="sound"')<page.indexOf('id="discover"'));
+ const order=['clean-access','agenda-home','discover','photodiary','stories','sound','useful'].map(id=>page.indexOf('id="'+id+'"'));
+ assert.ok(order.every((at,i)=>at>0&&(i===0||at>order[i-1])),'Home chapter order: '+order);
  assert.equal((page.match(/id="torremolinos-audio"/g)||[]).length,1);
  assert.equal((page.match(/id="sound"/g)||[]).length,1);
 });

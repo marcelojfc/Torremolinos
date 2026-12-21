@@ -20,7 +20,9 @@ function contrast(a,b){
  return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);
 }
 test("the site keeps no dark footer and uses the correct wordmark",()=>{
- for(const page of pages){
+ // The Home uses home-2027.css alone: see tests/home-2027.test.mjs.
+ assert.doesNotMatch(home,/torremolinos-logo-light\.svg/);
+ for(const page of pages.filter(p=>p!=="index.html")){
   const s=read(page);
   assert.match(s,/craft-finish\.css/,"craft stylesheet missing from "+page);
   assert.doesNotMatch(s,/torremolinos-logo-light\.svg/,"light logo on white footer: "+page);

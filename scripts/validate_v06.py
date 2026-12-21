@@ -54,7 +54,7 @@ def validate():
  for f in ["index.html","listen/index.html","gallery/index.html","explore/la-nogalera/index.html","legal/index.html","legal/editorial-policy.html","legal/event-source-policy.html","legal/copyright-credits.html"]:
   page_html(f)
  home=(ROOT/"index.html").read_text("utf-8")
- assert 'class="torre-home"' in home and 'v06.css' in home
+ assert 'class="torre-home"' in home and 'home-2027.css' in home
  assert 'id="torremolinos-audio"' in home
  assert 'id="heroMusicBtn"' in home and 'aria-pressed="false"' in home
  assert 'Lune_X/assets/audio/next-stop-torremolinos-preview.mp3' in home
