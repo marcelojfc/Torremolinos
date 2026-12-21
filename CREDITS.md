@@ -77,7 +77,7 @@ Dati aggiornati editorialmente al 2 novembre 2026; non costituiscono disponibili
 ## Music credit · Sound of Torremolinos (v0.6)
 
 - Artista / progetto: **LUNE_X** · progetto digitale indipendente con direzione creativa umana e produzione musicale assistita da IA.
-- Anteprima **Next Stop: Torremolinos** caricata dal progetto LUNE_X (file presente nel repository `manzo8b/Lune_X`): https://manzo8b.github.io/Lune_X/assets/audio/next-stop-torremolinos-preview.mp3
+- Anteprima **Next Stop: Torremolinos** caricata dal progetto LUNE_X (file presente nel repository `marcelojfc/Lune_X`): https://marcelojfc.github.io/Lune_X/assets/audio/next-stop-torremolinos-preview.mp3
 - Album **Welcome to the Paradise**: collegamento di distribuzione https://distrokid.com/hyperfollow/lunex9/welcome-to-the-paradise ; l'album completo non è ospitato dal progetto TORREMOLINOS.
 - La cover decorativa del player su TORREMOLINOS è un'illustrazione CSS a forma di vinile sovrapposta a una fotografia originale autorizzata della città. Non è la cover ufficiale dell'album.
 - Dichiarazione di conflitto editoriale: LUNE_X è un progetto collegato alla direzione creativa di questa guida. L'articolo musicale non è una recensione indipendente.
@@ -94,7 +94,7 @@ Dati aggiornati editorialmente al 2 novembre 2026; non costituiscono disponibili
 - Marchio vettoriale originale TORREMOLINOS: `brand/torremolinos-logo.svg`, con denominazione estesa, sole mediterraneo, palma e onde. Variante icona: `brand/torremolinos-symbol.svg`; favicon: `favicon.svg`.
 - Direzione visiva principale: bianco puro per gli sfondi, petrolio/teal contemporaneo e dettagli corallo e tramonto.
 - Grafica Pride: `assets/illustrations/pride-flag-ai.svg`, **illustrazione creata con assistenza IA**, non foto documentaria né immagine di una manifestazione realmente avvenuta. Presentata con un'etichetta nell'interfaccia.
-- LUNE_X: `https://manzo8b.github.io/Lune_X/assets/images/welcome-to-paradise-promo.webp`, artwork promozionale proveniente dal repository collegato LUNE_X. Non rappresenta una collaborazione con le piattaforme musicali mostrate nella locandina.
+- LUNE_X: `https://marcelojfc.github.io/Lune_X/assets/images/welcome-to-paradise-promo.webp`, artwork promozionale proveniente dal repository collegato LUNE_X. Non rappresenta una collaborazione con le piattaforme musicali mostrate nella locandina.
 - MadBear directory ufficiale: https://madbear.org/en ; permette di identificare categorie di appuntamenti di Torremolinos, **non prova da sola nuove date**.
 - INFINITY Instagram segnalato dall'utente: https://www.instagram.com/infinity_festival_/ ; può aiutare la verifica editoriale, ma non viene sottoposto a scraping automatico o a inferenze di date.
 - Trasparenza su elementi IA ai sensi del Regolamento (UE) 2024/1689, art. 50: `legal/ai-transparency.html`. L'indicazione è editoriale, non una certificazione giuridica.

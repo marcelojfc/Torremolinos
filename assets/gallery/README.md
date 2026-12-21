@@ -13,4 +13,4 @@ Per caricare: apri `assets/gallery/` → **Add file** → **Upload files** → t
 
 **Importante:** mantieni i nomi esattamente come sopra. Il sito è già predisposto per usarli. Nessuna immagine reale deve essere sostituita automaticamente con contenuti sintetici senza etichetta.
 
-Dopo il commit, controlla la pagina https://manzo8b.github.io/Torremolinos/ e l'anteprima https://manzo8b.github.io/Torremolinos/anteprima/ ; GitHub Pages va considerato aggiornato solo dopo la conferma del workflow.
+Dopo il commit, controlla la pagina https://marcelojfc.github.io/Torremolinos/ e l'anteprima https://marcelojfc.github.io/Torremolinos/anteprima/ ; GitHub Pages va considerato aggiornato solo dopo la conferma del workflow.
