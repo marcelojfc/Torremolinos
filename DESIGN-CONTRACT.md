@@ -50,3 +50,9 @@
 `SKILL design-taste-frontend(2).md`: photo-first art direction, anti-template composition, honest real content, measured frame, typography hierarchy, browser screenshot critique and test/fix iterations.
 
 Where the skills differ (e.g. frosted surfaces), prioritize the user's approved visual direction, legibility and functionality. Functional mobile navigation may have a subtle material; content cards should be opaque.
+
+## Inner pages (December 2026)
+
+Every page except the Home loads one stylesheet, `inner-2027.css`. It repeats the tokens of `home-2027.css` (ground, tint, ink, blue, spacing, corners): change a value in both files; `tests/inner-2027.test.mjs` fails if they differ. The bar markup (`.bar`, `.bar-logo`, `.bar-links`, `.bar-lang`) is the same on every page. `offline.html` keeps its own inline styles because it is also served for nested addresses.
+
+The earlier layered sheets (`design-system-2026.css`, `apple-premium.css`, `craft-*.css`, `commercial-experience.css`, `product-v6.css`, `narrative-v7.css`, `luminosity-v8.css`, `inner-*-2026.css` and the per-section `styles.css`) are no longer loaded by these pages or cached offline.

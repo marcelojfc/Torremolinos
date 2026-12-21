@@ -60,7 +60,7 @@ test('Home footer keeps its content, translations and offline copy',()=>{
  assert.match(css,/prefers-reduced-motion/);
  assert.doesNotMatch(css,/background:\s*#F58A17/i);
  assert.ok(home.includes('footer-professional-2026.js'),'footer translations missing from Home');
- for(const name of ['footer-professional-2026.css','footer-professional-2026.js']) {
+ for(const name of ['home-2027.css','footer-professional-2026.js']) {
   assert.ok(sw.includes('./'+name),name+' missing from service worker cache');
  }
  assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);

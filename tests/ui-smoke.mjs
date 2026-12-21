@@ -384,18 +384,18 @@ try{
     assert.equal(response.status(),200,'broken route '+path);
     await page.waitForTimeout(140);
     assert.deepEqual(await titleAudit(page),[],'title punctuation on '+path);
-    const style=await page.evaluate(()=>[...document.styleSheets].some(sheet=>sheet.href?.includes('apple-premium.css')));
-    assert.ok(style,'premium CSS not loaded on '+path);
+    const style=await page.evaluate(()=>[...document.styleSheets].some(sheet=>sheet.href?.includes('inner-2027.css')));
+    assert.ok(style,'inner stylesheet not loaded on '+path);
     const color=await page.evaluate(()=>getComputedStyle(document.querySelector('footer')).backgroundColor);
-    assert.equal(color,'rgb(16, 36, 75)','approved navy footer missing on '+path);
+    assert.equal(color,'rgb(244, 248, 252)','light footer missing on '+path);
 
     const layout=await page.evaluate(()=>({
       viewport:window.innerWidth,
       full:document.documentElement.scrollWidth,
-      hasFinalStyles:[...document.styleSheets].some(sheet=>sheet.href?.includes('narrative-v7.css'))
+      sheets:document.styleSheets.length
     }));
     assert.ok(layout.full<=layout.viewport+3,'horizontal overflow on '+path+': '+layout.full+' > '+layout.viewport);
-    assert.ok(layout.hasFinalStyles,'narrative v7 styling absent on '+path);
+    assert.equal(layout.sheets,1,'more than one stylesheet on '+path);
 
     if(path==='comer/'||path==='agenda/'){
       const hero=await page.evaluate(()=>{

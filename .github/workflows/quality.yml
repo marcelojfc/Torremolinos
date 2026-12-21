@@ -47,7 +47,7 @@ jobs:
               assert 'rel="canonical"' in html, article
               assert '<title>' in html and '<h1>' in html, article
               assert 'TORREMOLINOS' in html, article
-              assert 'article.css' in html, article
+              assert 'inner-2027.css' in html, article
               if article != 'stories/index.html':
                   assert 'Redacción TORREMOLINOS' in html, article
                   assert 'Fuentes y verificación' in html, article
@@ -55,7 +55,7 @@ jobs:
           assert 'rel="canonical"' in agenda
           assert 'id="events"' in agenda
           assert 'id="watchlist"' in agenda
-          assert 'app.js' in agenda and 'styles.css' in agenda
+          assert 'app.js' in agenda and 'inner-2027.css' in agenda
           assert 'torremolinosplus.com' in agenda
           assert 'agenda/' in src
           assert 'agenda/' in src

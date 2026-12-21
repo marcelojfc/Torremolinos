@@ -58,25 +58,9 @@ test('four-colour identity, and motion preferences', () => {
 test('PWA updates include product styles and approved theme', () => {
   const sw=file('service-worker.js');
   const manifest=JSON.parse(file('manifest.webmanifest'));
-  assert.match(sw,/design-system-2026\.css/);
+  assert.match(sw,/inner-2027\.css/);
   assert.equal(manifest.theme_color,'#16865A');
   assert.equal(manifest.background_color.toUpperCase(),'#FFFFFF');
-});
-
-test('destination pages share the design system', () => {
-  const paths=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html'];
-  paths.forEach(path => assert.match(file(path), /design-system-2026\.css/,path+' missing stylesheet'));
-});
-
-
-test('new Apple product layer is loaded last on every destination', () => {
-  const paths=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html'];
-  paths.forEach(path=>{
-    const source=file(path);
-    assert.match(source,/apple-premium\.css/,path+' premium CSS missing');
-    assert.match(source,/apple-runtime\.js/,path+' title rule missing');
-    assert.ok(source.indexOf('apple-premium.css')>source.indexOf('design-system-2026.css'),path+' wrong stylesheet order');
-  });
 });
 
 test('the user-supplied hero is installed as two optimized WebP photos', () => {
@@ -127,21 +111,14 @@ test('narrative copy and punctuation-free titles in all six languages', () => {
 test('offline cache contains the modern UI and two actual hero photographs', () => {
   const sw=file('service-worker.js');
   assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);
-  ['apple-premium.css','apple-runtime.js','hero-apple-2026.webp','hero-apple-2026-mobile.webp'].forEach(x=>assert.ok(sw.includes(x),x+' missing from offline cache'));
+  ['inner-2027.css','apple-runtime.js','hero-apple-2026.webp','hero-apple-2026-mobile.webp'].forEach(x=>assert.ok(sw.includes(x),x+' missing from offline cache'));
   assert.doesNotThrow(()=>new Script(sw));
 });
 
 
-test('craft refinements are last, consistent, and offline-available',()=>{
-  const sections=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html'];
+test('craft refinement sheet stays well formed and accessible',()=>{
   const craft=file('craft-refinement.css');
-  for(const path of sections){
-    const page=file(path);
-    assert.match(page,/craft-refinement\.css/,path+' refinement not loaded');
-    assert.ok(page.indexOf('craft-refinement.css')>page.indexOf('craft-finish.css'),path+' craft css must override prior craft layer');
-  }
   assert.match(file('service-worker.js'),/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);
-  assert.match(file('service-worker.js'),/craft-refinement\.css/);
   assert.equal((craft.match(/\{/g)||[]).length,(craft.match(/\}/g)||[]).length);
   assert.match(craft,/prefers-reduced-motion/);
   assert.match(craft,/prefers-contrast:more/);
@@ -186,19 +163,6 @@ test('all static section headings are punctuation-free at source',()=>{
 });
 
 
-test('commercial experience is consistently loaded last across 20 inner public entrypoints',()=>{
-  const paths=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html',
-    'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html','legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',
-    'legal/editorial-policy.html','legal/event-source-policy.html','legal/ai-transparency.html','legal/copyright-credits.html',
-    'stories/torremolinos-mucho-mas-que-sol-y-playa.html','stories/la-nogalera-donde-la-noche-tiene-historia.html',
-    'stories/pasaje-begona-memoria-de-libertad.html','stories/san-miguel-la-fiesta-que-saca-torremolinos-a-la-calle.html'];
-  for(const path of paths){
-    const src=file(path);
-    assert.match(src,/commercial-experience\.css/,path+' missing commercial stylesheet');
-    assert.ok(src.indexOf('commercial-experience.css')>src.indexOf('craft-refinement.css'),path+' commercial CSS is not last');
-  }
-});
-
 test('distinctive commercial sections, exclusively rounded content and oval actions',()=>{
  const css=file('commercial-experience.css');
  assert.equal((css.match(/\{/g)||[]).length,(css.match(/\}/g)||[]).length);
@@ -235,25 +199,11 @@ test('commercial storytelling is authored in all six locales and the action is f
 test('commercial stylesheet is present in offline shell',()=>{
  const sw=file('service-worker.js');
  assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);
- assert.match(sw,/commercial-experience\.css/);
+ assert.match(sw,/home-2027\.css/);
  assert.match(file('index.html'),/apple-runtime\.js/);
 });
 
 
-test('v6 product scenes load last on every published page',()=>{
- const pages=['agenda/index.html','comer/index.html','gallery/index.html','listen/index.html','stories/index.html','explore/la-nogalera/index.html',
- 'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html','legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',
- 'legal/editorial-policy.html','legal/event-source-policy.html','legal/ai-transparency.html','legal/copyright-credits.html',
- 'stories/torremolinos-mucho-mas-que-sol-y-playa.html','stories/la-nogalera-donde-la-noche-tiene-historia.html',
- 'stories/pasaje-begona-memoria-de-libertad.html','stories/san-miguel-la-fiesta-che-saca-torremolinos-a-la-calle.html'];
- const last=pages.pop();pages.push(last.replace('fiesta-che','fiesta-que'));
- for(const path of pages){
-  const source=file(path);
-  assert.match(source,/product-v6\.css/,path+' is missing product stylesheet');
-  const head=source.split(/<\/head>/i)[0];
-  assert.ok(head.lastIndexOf('product-v6.css')>head.lastIndexOf('commercial-experience.css'),path+' premium override order wrong');
- }
-});
 test('v6 hierarchy and critical screenshot contrast repairs exist',()=>{
  const css=file('product-v6.css');
  assert.equal((css.match(/\{/g)||[]).length,(css.match(/\}/g)||[]).length);
@@ -273,7 +223,6 @@ test('v6 hierarchy and critical screenshot contrast repairs exist',()=>{
 test('v6 offline shell includes its stylesheet and original supplied hero',()=>{
  const sw=file('service-worker.js');
  assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);
- assert.match(sw,/product-v6\.css/);
  assert.match(sw,/product-v6\.js/);
  assert.match(file('index.html'),/product-v6\.js/);
  assert.match(file('apple-premium.css'),/hero-apple-2026\.webp/);
@@ -281,26 +230,10 @@ test('v6 offline shell includes its stylesheet and original supplied hero',()=>{
 });
 
 
-test('v7 narrative system is loaded last on all core and editorial pages',()=>{
- const pages=['agenda/index.html','comer/index.html','gallery/index.html',
- 'listen/index.html','stories/index.html','explore/la-nogalera/index.html',
- 'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html',
- 'legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',
- 'legal/editorial-policy.html','legal/event-source-policy.html','legal/ai-transparency.html',
- 'legal/copyright-credits.html','stories/torremolinos-mucho-mas-que-sol-y-playa.html',
- 'stories/la-nogalera-donde-la-noche-tiene-historia.html',
- 'stories/pasaje-begona-memoria-de-libertad.html',
- 'stories/san-miguel-la-fiesta-que-saca-torremolinos-a-la-calle.html'];
- for(const path of pages){
-  const html=file(path);
-  const head=html.split(/<\/head>/i)[0];
-  assert.match(head,/narrative-v7\.css/,path+' missing stylesheet');
-  assert.ok(head.indexOf('narrative-v7.css')>head.indexOf('product-v6.css'),path+' stylesheet order');
- }
+test('v7 narrative script is on the Home and cached offline',()=>{
  assert.match(file('index.html'),/narrative-v7\.js/);
  const sw=file('service-worker.js');
  assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);
- assert.match(sw,/narrative-v7\.css/);
  assert.match(sw,/narrative-v7\.js/);
 });
 test('final craft enforces four colours, readable scenes and genuine responsive differentiation',()=>{
@@ -354,23 +287,9 @@ test('v8 daylight section families, tactile hover and accessible motion fallback
  assert.match(js,/prefers-reduced-motion/);
  new Script(js,{filename:'luminosity-v8.js'});
 });
-test('v8 loads after v7 on all public pages, and narrative asset cached offline',()=>{
- const pages=['agenda/index.html','comer/index.html','gallery/index.html',
-   'listen/index.html','stories/index.html','explore/la-nogalera/index.html',
-   'legal/index.html','legal/privacy-policy.html','legal/cookie-policy.html',
-   'legal/terms-of-use.html','legal/contact.html','legal/accessibility.html',
-   'legal/editorial-policy.html','legal/event-source-policy.html','legal/ai-transparency.html',
-   'legal/copyright-credits.html','stories/torremolinos-mucho-mas-que-sol-y-playa.html',
-   'stories/la-nogalera-donde-la-noche-tiene-historia.html',
-   'stories/pasaje-begona-memoria-de-libertad.html',
-   'stories/san-miguel-la-fiesta-que-saca-torremolinos-a-la-calle.html'];
- for(const path of pages){
-   const h=file(path).split(/<\/head>/i)[0];
-   assert.ok(h.lastIndexOf('luminosity-v8.css')>h.lastIndexOf('narrative-v7.css'),'v8 cascade missing '+path);
- }
+test('v8 pointer script and seasonal article are cached offline',()=>{
  const sw=file('service-worker.js');
  assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);
- assert.match(sw,/luminosity-v8.css/);
  assert.match(sw,/luminosity-v8.js/);
  assert.match(sw,/navidad-ano-nuevo-torremolinos-malaga-2026-2027.html/);
 });

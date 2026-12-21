@@ -82,7 +82,7 @@ def validate():
  assert manifest["theme_color"]=="#16865A"
  sw=(ROOT/"service-worker.js").read_text("utf-8")
  assert re.search(r"torremolinos-v[0-9]+",sw) and "'./listen/'" in sw
- assert "'./craft-finish.css'" in sw and "'./craft-runtime.js'" in sw
+ assert "'./inner-2027.css'" in sw and "'./craft-runtime.js'" in sw
  gallery=(ROOT/"gallery/data.js").read_text("utf-8")
  assert "TORREMOLINOS_GALLERY" in gallery
  assert "provenance" in gallery and '"ai"' in gallery

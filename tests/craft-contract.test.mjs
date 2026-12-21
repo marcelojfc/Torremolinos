@@ -24,9 +24,7 @@ test("the site keeps no dark footer and uses the correct wordmark",()=>{
  assert.doesNotMatch(home,/torremolinos-logo-light\.svg/);
  for(const page of pages.filter(p=>p!=="index.html")){
   const s=read(page);
-  assert.match(s,/craft-finish\.css/,"craft stylesheet missing from "+page);
   assert.doesNotMatch(s,/torremolinos-logo-light\.svg/,"light logo on white footer: "+page);
-  assert.ok(s.indexOf("craft-finish.css")>s.indexOf("apple-premium.css"),"wrong CSS cascade order: "+page);
  }
  assert.match(craft,/body\.torre-home \.footer\{[\s\S]*?background:var\(--craft-white\)!important/);
  assert.match(craft,/body\[data-coast\]:not\(\.torre-home\) :is\(\.footer,\.foot,\.bottom\)/);
@@ -85,7 +83,7 @@ test("app keeps native focus, reduced motion, and tactile hit targets",()=>{
 });
 test("PWA revs its version and caches the finishing assets",()=>{
  assert.match(sw,/const CACHE='torremolinos-v(?:3[3-9]|[4-9]\d|\d{3,})';/);
- assert.match(sw,/\.\/craft-finish\.css/);
+ assert.match(sw,/\.\/inner-2027\.css/);
  assert.match(sw,/\.\/craft-runtime\.js/);
 });
 
@@ -103,7 +101,7 @@ test("all legal and published editorial footers inherit the white visual contrac
   ];
   for(const path of extra){
     const source=read(path);
-    assert.match(source,/craft-finish\.css/,path+" light stylesheet missing");
+    assert.match(source,/inner-2027\.css/,path+" light stylesheet missing");
     assert.match(source,/apple-runtime\.js/,path+" heading normalization missing");
     assert.match(source,/data-coast=/,path+" no body theme binding");
   }
