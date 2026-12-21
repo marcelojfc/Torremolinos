@@ -19,7 +19,7 @@ function addDays(date,n){const d=new Date(date+'T12:00:00Z');d.setUTCDate(d.getU
 function calendarUrl(e){const from=e.start.replaceAll('-',''),to=addDays(e.end,1).replaceAll('-','');const u=new URL('https://calendar.google.com/calendar/render');u.searchParams.set('action','TEMPLATE');u.searchParams.set('text',e.title);u.searchParams.set('dates',from+'/'+to);u.searchParams.set('details','Verifica cambios con organizadores: '+e.source+'\n'+(e.note||''));u.searchParams.set('location',e.venue);return u.toString()}
 function icsUrl(e){
   const esc=s=>String(s||'').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
-  const start=e.start.replaceAll('-',''),end=addDays(e.end,1).replaceAll('-');
+  const start=e.start.replaceAll('-',''),end=addDays(e.end,1).replaceAll('-','');
   const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//TORREMOLINOS//Agenda//ES','CALSCALE:GREGORIAN','BEGIN:VEVENT',
   'UID:'+esc(e.id)+'@torremolinos-guide','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z/,'Z'),
   'DTSTART;VALUE=DATE:'+start,'DTEND;VALUE=DATE:'+end,'SUMMARY:'+esc(e.title),'LOCATION:'+esc(e.venue),

@@ -1,6 +1,6 @@
 # TORREMOLINOS — Scanner y agenda completa (v0.5)
 
-**Última comprobación editorial inicial:** 2 de noviembre de 2026.
+**Última comprobación editorial:** 21 de diciembre de 2026 (la inicial fue el 2 de noviembre).
 **Huso de los eventos:** Europe/Madrid.
 **Estatus:** código y fuentes en GitHub; la ejecución programada de GitHub Actions aún requiere comprobación.
 
@@ -25,7 +25,7 @@ Se pueden añadir nuevas fuentes de organizadores tras comprobar accesibilidad, 
 1. El scanner recopila **señales de cambio**: diferencias en fechas generales de eventos o títulos nuevos.
 2. Las fechas se contrastan con el anuncio oficial actual, excluyendo material antiguo reutilizado.
 3. Solo tras la verificación editorial se modifica manualmente `agenda/events.json`, con **fecha y URL de comprobación**.
-4. **Daddy Week**, **Daddy Xmas**, la edición de otoño de **INFINITY** y **Bear Fest 2027** siguen en `watchlist` hasta tener confirmación directa suficiente; no se convierte un cartel de otra edición en una fecha vigente.
+4. **Bear Fest 2027** sigue en `watchlist` hasta tener confirmación directa suficiente; no se convierte un cartel de otra edición en una fecha vigente.
 5. No extrapolar la regularidad de una fiesta semanal sin un anuncio por fecha.
 6. No inferir precios, horarios, entradas disponibles ni aforos: un enlace original no constituye disponibilidad verificada.
 7. Mantener eventos culturales y LGBTQ+ con igual rigor; indicar restricciones 18+ cuando proceda sin detalles explícitos innecesarios.

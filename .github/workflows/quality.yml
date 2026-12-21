@@ -112,8 +112,8 @@ jobs:
           assert any(e['id']=='madbear-beach-2027' for e in events)
           assert any(e['id']=='infinity-2027' for e in events)
           assert len([e for e in events if e['kind']=='lgbtq'])>=24
-          assert any(e['id']=='navidaddys-20dec26' for e in events)
-          assert any(x['id']=='daddy-week-2027' for x in feed['watchlist'])
+          assert any(e['id']=='navidaddys-2026' for e in events)
+          assert any(x['id']=='bear-fest-2027' for x in feed['watchlist'])
           assert Path('agenda/scanner-baseline.json').exists()
           assert 'scanner-baseline.json' in Path('scripts/scan_events.py').read_text('utf-8')
           print('TORREMOLINOS: homepage, editorial pages and SEO checks passed')
