@@ -18,7 +18,7 @@ test('every inner page loads inner-2027.css and nothing else',()=>{
  assert.ok(sw.includes("'./inner-2027.css'"));
 });
 test('inner pages share the Home colours',()=>{
- for(const n of ['ground','tint','ink','soft','blue','blue-deep','edge','gap','round'])assert.equal(token(css,n),token(home,n),n);
+ for(const n of ['ground','tint','ink','soft','blue','blue-deep','sun','edge','gap','round'])assert.equal(token(css,n),token(home,n),n);
  assert.doesNotMatch(css,/gradient\(/);
  assert.equal((css.match(/\{/g)||[]).length,(css.match(/\}/g)||[]).length);
 });
@@ -26,7 +26,7 @@ test('text colours reach AA on every surface they are used on',()=>{
  const full=h=>h.length===4?'#'+[...h.slice(1)].map(c=>c+c).join(''):h;
  const L=h=>{const c=full(h).slice(1).match(/../g).map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return .2126*c[0]+.7152*c[1]+.0722*c[2]};
  const ratio=(a,b)=>(Math.max(L(a),L(b))+.05)/(Math.min(L(a),L(b))+.05),c=n=>token(css,n);
- for(const [a,b] of [['ink','ground'],['ink','tint'],['soft','ground'],['soft','tint'],['blue-deep','ground'],['blue-deep','tint'],['ground','blue'],['ground','ink'],['blue','ground'],['blue','tint']])
+ for(const [a,b] of [['ink','ground'],['ink','sun'],['ink','tint'],['soft','ground'],['soft','tint'],['blue-deep','ground'],['blue-deep','tint'],['ground','blue'],['ground','ink'],['blue','ground'],['blue','tint']])
   assert.ok(ratio(c(a),c(b))>=4.5,a+' on '+b+' '+ratio(c(a),c(b)));
 });
 test('one shared bar with logo, links and language on every page',()=>{
@@ -37,6 +37,12 @@ test('one shared bar with logo, links and language on every page',()=>{
   assert.match(bar,/<nav class="bar-links" aria-label="[^"]+">/,path);
   assert.match(bar,/torremolinos-logo-clean\.svg/,path);
  }
+});
+test('every inner page has the phone menu in the head, in six languages and offline',()=>{
+ for(const path of pages)assert.match(read(path).split('</head>')[0],/<script src="(?:\.\.\/)+inner-menu\.js"><\/script>/,path);
+ const js=read('inner-menu.js');
+ for(const l of ['es','en','it','de','fr','ru'])assert.match(js,new RegExp('\\n  '+l+':\\['),l);
+ assert.ok(sw.includes("'./inner-menu.js'"));
 });
 test('sections with dynamic headings keep the title rule script',()=>{
  for(const d of dirs.filter(d=>!['explore','tu-torremolinos'].includes(d)))assert.match(read(d+'/index.html'),/apple-runtime\.js/,d);
