@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/event-scanner.yml'
       - 'scripts/scan_events.py'
+      - 'scripts/scanner_issue.py'
       - 'scripts/fixtures/**'
       - 'agenda/events.json'
       - 'agenda/scanner-baseline.json'
@@ -29,6 +30,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Test finding detection and issue bookkeeping
+        run: python3 -m unittest discover -s tests -p "test_*.py"
       - name: Test the scanner against known fixtures
         run: python3 scripts/scan_events.py --fixture-dir scripts/fixtures --out reports/fixture-check --strict
       - name: Scan public organiser and association sources
@@ -46,23 +49,31 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if ! python3 -c 'import json; assert json.load(open("reports/agenda-scan/scan-result.json"))["reviewRequired"]'; then
-            echo "No discrepancies: no issue required."
+          SCAN=reports/agenda-scan
+          cat "$SCAN/scan-report.md" >> "$GITHUB_STEP_SUMMARY"
+          if [ -s "$SCAN/unreachable.txt" ]; then
+            echo "::warning title=Fuentes inaccesibles::$(paste -sd ' ' "$SCAN/unreachable.txt")"
+          fi
+          if [ ! -s "$SCAN/findings.txt" ]; then
+            echo "No findings: no issue required."
             exit 0
           fi
           TITLE="[Agenda] Revisar nuevas fechas LGBTQ+"
-          DIGEST=$(cat reports/agenda-scan/digest.txt)
-          cp reports/agenda-scan/scan-report.md reports/agenda-scan/issue-body.md
-          printf '\n<!-- scanner-digest:%s -->\n' "$DIGEST" >> reports/agenda-scan/issue-body.md
-          NUMBER=$(gh issue list --state open --json number,title --jq '.[] | select(.title=="[Agenda] Revisar nuevas fechas LGBTQ+") | .number' | head -n 1 || true)
+          NUMBER=$(gh issue list --state open --json number,title --jq '.[] | select(.title=="[Agenda] Revisar nuevas fechas LGBTQ+") | .number' | head -n 1)
+          : > "$SCAN/known.txt"
+          if [ -n "$NUMBER" ]; then
+            gh issue view "$NUMBER" --json body --jq '.body' > "$SCAN/current.md"
+            python3 scripts/scanner_issue.py known "$SCAN/current.md" > "$SCAN/known.txt"
+          fi
+          NEW=$(python3 scripts/scanner_issue.py new "$SCAN/findings.txt" "$SCAN/known.txt")
+          if [ "$NEW" = "0" ]; then
+            echo "Every finding is already recorded in the open issue."
+            exit 0
+          fi
+          python3 scripts/scanner_issue.py body "$SCAN/scan-report.md" "$SCAN/findings.txt" "$SCAN/known.txt" > "$SCAN/issue-body.md"
           if [ -z "$NUMBER" ]; then
-            gh issue create --title "$TITLE" --body-file reports/agenda-scan/issue-body.md || echo "Issues are unavailable; report preserved as workflow artifact."
+            gh issue create --title "$TITLE" --body-file "$SCAN/issue-body.md"
           else
-            CURRENT=$(gh issue view "$NUMBER" --json body --jq '.body' || true)
-            if ! printf '%s' "$CURRENT" | grep -Fq "scanner-digest:$DIGEST"; then
-              gh issue edit "$NUMBER" --body-file reports/agenda-scan/issue-body.md || true
-              gh issue comment "$NUMBER" --body "El escáner detectó un informe nuevo. Revisa el reporte antes de editar agenda/events.json. Ejecución: $GITHUB_RUN_ID" || true
-            else
-              echo "Existing issue already reflects this source state."
-            fi
+            gh issue edit "$NUMBER" --body-file "$SCAN/issue-body.md"
+            gh issue comment "$NUMBER" --body "Hallazgos nuevos: $NEW. Revisa el reporte antes de editar agenda/events.json. Ejecución: $GITHUB_RUN_ID"
           fi
