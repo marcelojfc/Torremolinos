@@ -85,7 +85,7 @@ Vedere [CREDITS.md](./CREDITS.md). Suggerimenti o correzioni tramite GitHub Issu
 - **Bozza grafica del futuro sito**: `anteprima/`, esplicitamente `noindex`, con fotografica originale, gastronomia, Stories e agenda LGBTQ+.
 - **Agenda completa v0.5**: pagina `agenda/` ricostruita con filtri per mese e tema, 27 appuntamenti iniziali (24 LGBTQ+ e 3 culturali), 5 eventi monitorati senza date pienamente verificate, link ufficiali e aggiunta a Google Calendar.
 - **Fonti prioritarie**: ACOGAT/Torremolinos PLUS, INFINITY Festival e MADBEAR. Le date di Infinity giugno 2027 e MadBear agosto 2027 provengono da siti degli organizzatori; programma giornaliero MadBear contiene riferimenti ad anni precedenti e non viene importato automaticamente.
-- **Daddy**: NaviDaddy’s del 20 dicembre 2026 è datato da Torremolinos PLUS; Daddy Week 2027, Daddy Xmas e altre edizioni sono sotto verifica, senza attribuire false date.
+- **Daddy**: NaviDaddy’s (24 dicembre 2026 – 2 gennaio 2027), Daddy Xmas (27–30 dicembre 2026) e Daddy Week (20–26 settembre 2027) sono datati da Torremolinos PLUS, verificati il 21 dicembre 2026.
 - **Scanner quotidiano** `.github/workflows/event-scanner.yml`: controlla le fonti pubbliche alle 06:17 UTC, salva un rapporto e propone una issue se rileva nuove date, titoli o errori. **Non modifica automaticamente le date pubbliche.** L'effettiva esecuzione su GitHub Actions deve ancora essere confermata.
 - **Test**: `scripts/fixtures/`, `agenda/scanner-baseline.json` e workflow QA esteso per controllare fonte, integrità dei dati, nuove pagine e JavaScript.
 - **SEO**: sitemap con 8 URL indicizzabili; anteprima esclusa dai motori.

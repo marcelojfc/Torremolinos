@@ -62,7 +62,7 @@ def date_span(text,kind):
     # Anchored to the *festival heading*; ignore old subprogrammes copied below it.
     patterns={
       "madbear":r"MADBEAR\s*BEACH\s*(20\d\d)\s*(\d{1,2})\s*[-–—]\s*(\d{1,2})\s*(?:AGOSTO|AUGUST)",
-      "infinity":r"INFINITY\s*Festival\s*Summer\s*Edition(?:(?!KINK Festival).){0,500}?(\d{1,2})\s*[-–—]\s*(\d{1,2})\s*June\s*(20\d\d)",
+      "infinity":r"INFINITY\s*Festival(?:(?!KINK Festival).){0,500}?(\d{1,2})\s*[-–—]\s*(\d{1,2})\s*June\s*(20\d\d)",
     }
     m=re.search(patterns[kind],text,re.I|re.S)
     if not m:return None
@@ -80,7 +80,7 @@ def acogat_headings(headings):
     names=[]
     ban={"Explore","Association","Save the date","Festivals","Everything coming up"}
     for name in headings:
-        if 4<=len(name)<=150 and name not in ban and not name.lower().startswith("looking for"):
+        if 4<=len(name)<=150 and name not in ban and not name.endswith("?") and not name.lower().startswith("looking for"):
             names.append(name)
     return list(dict.fromkeys(names))
 def review_acogat(headings,curated):

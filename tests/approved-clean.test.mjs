@@ -103,7 +103,8 @@ test('Home Agenda derives the next three confirmed future events and real editor
  const {upcoming,localDay,validDate}=sandbox.module.exports;
  const data=JSON.parse(read('agenda/events.json'));
  const ids=(input,now)=>Array.from(upcoming(input,new Date(now)),x=>x.id);
- assert.deepEqual(ids(data,'2026-11-24T09:00:00+01:00'),['drag-mariquita-28nov26','fetish-awards-4dec26','ellas-12dec26']);
+ assert.deepEqual(ids(data,'2026-11-24T09:00:00+01:00'),['drag-mariquita-28nov26','aldea-papa-noel-26','fetish-awards-4dec26']);
+ assert.deepEqual(ids(data,'2026-12-21T12:00:00+01:00'),['parque-navidad-26','rainbow-voices-23dec26','bears-navidad-26']);
  assert.deepEqual(ids(data,'2028-01-01T00:00:00Z'),[]);
  assert.equal(localDay(new Date('2026-11-24T23:30:00Z')),'2026-11-25');
  assert.equal(validDate('2026-02-30'),false);
@@ -147,3 +148,7 @@ test('Essentials preserves three service cards and one consent-driven map, with 
 });
 
 test('Standalone planner preserves the existing route storage, catalog, legacy URLs and offline shell',()=>{const planner=read('tu-torremolinos/index.html'),js=read('tu-torremolinos/planner.js');new vm.Script(js);assert.doesNotMatch(page,/<section[^>]*id="plan"/);for(const id of ['plan','route','moods','sharePlan','resetPlan','directions'])assert.ok(planner.includes('id="'+id+'"'));assert.match(js,/torremolinos\.plan/);assert.match(page,/torremolinos\.favs/);assert.match(js,/TORREMOLINOS_PLACES/);assert.match(page,/location\.replace\(target\.href\)/);assert.ok(sw.includes("'./tu-torremolinos/'"));assert.ok(read('sitemap.xml').includes('/tu-torremolinos/'));});
+
+test('Agenda calendar export strips dashes from every date',()=>{
+ assert.doesNotMatch(read('agenda/app.js'),/replaceAll\('-'\)/);
+});
