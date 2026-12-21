@@ -276,7 +276,7 @@ figcaption small{color:var(--soft);font-size:.875rem;font-weight:400}
  html{scroll-padding-top:72px}
  body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
  .topinner{min-height:62px;gap:8px}
- .topbar .brand-logo-img{height:32px}
+ .topbar .brand-logo-img{height:44px;aspect-ratio:3.72;object-fit:cover;object-position:left}
  .langwrap select{padding:0 28px 0 12px;background-position:right 10px center}
  .tm-mobile-menu-trigger{padding:0 13px}
  .hero{grid-template-columns:1fr;grid-template-areas:"name" "say" "sea" "do" "all"}

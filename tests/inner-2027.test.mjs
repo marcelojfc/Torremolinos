@@ -38,6 +38,12 @@ test('one shared bar with logo, links and language on every page',()=>{
   assert.match(bar,/torremolinos-logo-clean\.svg/,path);
  }
 });
+test('every inner page has the phone menu in the head, in six languages and offline',()=>{
+ for(const path of pages)assert.match(read(path).split('</head>')[0],/<script src="(?:\.\.\/)+inner-menu\.js"><\/script>/,path);
+ const js=read('inner-menu.js');
+ for(const l of ['es','en','it','de','fr','ru'])assert.match(js,new RegExp('\\n  '+l+':\\['),l);
+ assert.ok(sw.includes("'./inner-menu.js'"));
+});
 test('sections with dynamic headings keep the title rule script',()=>{
  for(const d of dirs.filter(d=>!['explore','tu-torremolinos'].includes(d)))assert.match(read(d+'/index.html'),/apple-runtime\.js/,d);
 });
