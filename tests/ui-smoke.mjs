@@ -356,7 +356,7 @@ try{
       assert.equal(await page.locator('#route li').count(),steps-1,'cannot remove a stop');
       const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('torremolinos.plan')));
       await page.reload();assert.equal(await page.locator('#route li').count(),saved.length);
-      await page.locator('#plannerHome').click();await page.waitForURL('**/?lang=*');
+      await page.locator('.bar-menu summary').click();await page.locator('.bar-menu a').first().click();await page.waitForURL('**/?lang=*');
       await page.locator('[data-shortcut="lgbt"]').click();
       assert.equal(await page.locator('#cards .place').count(),2,'LGBTQ+ photo filter failed');
       await page.locator('[data-shortcut="practical"]').click();
