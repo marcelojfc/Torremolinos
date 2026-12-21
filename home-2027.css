@@ -1,7 +1,7 @@
 /* Torremolinos Home 2027. The only stylesheet of the Home page.
    One white ground, one ink, one blue. Pictures carry the rest of the colour. */
 :root{
- --ground:#fff;--tint:#f4f8fc;--ink:#10244b;--soft:#46557a;--blue:#096bcb;--blue-deep:#0757a6;--sun:#f58a17;
+ --ground:#fff;--tint:#f4f8fc;--ink:#10244b;--soft:#46557a;--blue:#096bcb;--blue-deep:#0757a6;--sun:#ffc233;
  --edge:clamp(18px,3.2vw,56px);--gap:clamp(14px,1.6vw,26px);--chapter:clamp(88px,11vw,176px);
  --round:clamp(16px,1.6vw,26px);--spring:cubic-bezier(.22,1,.36,1);
  color-scheme:light;
@@ -208,11 +208,11 @@ figcaption small{color:var(--soft);font-size:.875rem;font-weight:400}
 .magazine-text .photoattribution{order:9;color:var(--soft);font-size:.875rem}
 .magazine-card.primary h3{font-size:clamp(1.8rem,3.2vw,3.1rem);line-height:1.04;letter-spacing:-.035em}
 .readmore{display:inline-flex;gap:.4em;color:var(--blue);font-weight:600}
-.l8-season-promo{display:grid;grid-template-columns:5fr 7fr;margin-top:clamp(40px,5vw,80px);border-radius:var(--round);overflow:hidden;background:var(--tint);text-decoration:none}
+.l8-season-promo{display:grid;grid-template-columns:5fr 7fr;margin-top:clamp(40px,5vw,80px);border-radius:var(--round);overflow:hidden;background:var(--sun);text-decoration:none}
 .l8-season-promo-copy{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:clamp(26px,4vw,68px)}
 .l8-season-promo-copy small{font-size:1rem}
 .l8-season-promo-copy strong{font-size:clamp(1.8rem,3.4vw,3.3rem);line-height:1.03;letter-spacing:-.036em}
-.l8-season-promo-copy em{margin-top:8px;color:var(--blue);font-style:normal;font-weight:600}
+.l8-season-promo-copy em{margin-top:8px;color:var(--ink);font-style:normal;font-weight:600}
 .l8-season-promo-photo{height:100%;min-height:clamp(260px,32vw,520px);max-height:none;border-radius:0}
 .story-disclosure{margin-top:22px}
 .story-banner{margin-top:6px;color:var(--soft);font-size:.9375rem}
