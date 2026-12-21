@@ -131,6 +131,26 @@ def scan(fixtures=None):
     # Always mark the watchlist for manual review: this is not an automatic suggestion to publish.
     report={"scannedAtUTC":dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),"readOnly":True,"editorialUpdated":feed["editorialUpdated"],"sourceResults":results,"reviewRequired":bool(issues),"reviewIssues":issues,"pendingIds":[e["id"] for e in feed["watchlist"]]}
     return report
+def finding_keys(report):
+    """One stable key per finding, so a source that comes and goes never looks new.
+
+    An unreachable source is not an agenda change. It becomes a finding only
+    when every source fails, because then the scanner is not monitoring at all.
+    """
+    found=[];sources=report["sourceResults"]
+    if sources and not any(r["reachable"] for r in sources.values()):
+        found.append("all-sources-unreachable")
+    for key,r in sources.items():
+        if not r["reachable"]:continue
+        check=r.get("dateCheck")
+        if check and check["status"]!="same":
+            found.append(f"{key}:date:{check['status']}:{check['found']}")
+        discovery=r.get("discovery")
+        if discovery:
+            found+=[f"{key}:heading:{normalized(h)}" for h in discovery["unrecognized_headings"]]
+            if discovery.get("type")=="official_hub" and not discovery["headings"]:
+                found.append(f"{key}:hub-sections-missing")
+    return sorted({hashlib.sha256(f.encode()).hexdigest()[:12] for f in found})
 def write_report(report,outdir):
     outdir.mkdir(parents=True,exist_ok=True)
     (outdir/"scan-result.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -156,6 +176,9 @@ def write_report(report,outdir):
     (outdir/"scan-report.md").write_text("\n".join(lines),encoding="utf-8")
     digest=hashlib.sha256(json.dumps({"sources":report["sourceResults"],"issues":report["reviewIssues"]},ensure_ascii=False,sort_keys=True).encode()).hexdigest()[:16]
     (outdir/"digest.txt").write_text(digest+"\n",encoding="utf-8")
+    (outdir/"findings.txt").write_text("".join(k+"\n" for k in finding_keys(report)),encoding="utf-8")
+    unreachable=[k for k,r in report["sourceResults"].items() if not r["reachable"]]
+    (outdir/"unreachable.txt").write_text("".join(k+"\n" for k in unreachable),encoding="utf-8")
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--fixture-dir",help="Directory with madbear.html, infinity.html and acogat.html")
