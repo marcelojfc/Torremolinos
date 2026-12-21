@@ -14,7 +14,7 @@
 **Status:** design direction — November 2026  
 **Owner:** Marcelo Javier Fernandez Caballero  
 **Product:** independent, multilingual, mobile-first city-guide micro-app  
-**Public site:** https://manzo8b.github.io/Torremolinos/
+**Public site:** https://marcelojfc.github.io/Torremolinos/
 
 ## Non-negotiable product identity
 
