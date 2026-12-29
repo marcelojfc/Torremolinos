@@ -1,0 +1,438 @@
+{
+  "batch": "04",
+  "status": "uploaded_not_published",
+  "date": "2026-12-29",
+  "notes": "9 soggetti scattati da MF a Torremolinos. Nessuna pagina li usa ancora: collegarli solo dopo la validazione di MF. Solo ritaglio, luce, conversione sRGB e compressione; EXIF rimossi.",
+  "items": [
+    {
+      "id": "batch-04-31",
+      "originale": [
+        "IMG_7457.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: scheda Bodega Guerola",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g31-bodega-guerola-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 188
+        },
+        {
+          "src": "assets/gallery/batch-04/g31-bodega-guerola-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 76
+        },
+        {
+          "src": "assets/gallery/batch-04/g31-bodega-guerola-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 240
+        },
+        {
+          "src": "assets/gallery/batch-04/g31-bodega-guerola-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 100
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g31-bodega-guerola-horizontal-1450.webp",
+      "title": {
+        "es": "Bodega Guerola",
+        "it": "Bodega Guerola",
+        "en": "Bodega Guerola",
+        "de": "Bodega Guerola",
+        "fr": "Bodega Guerola",
+        "ru": "Bodega Guerola"
+      },
+      "alt": {
+        "es": "Fachada de Bodega Guerola con balcón florido, toldo amarillo y el rótulo «desde 1962»",
+        "it": "Facciata di Bodega Guerola con il balcone fiorito, la tenda gialla e la scritta «desde 1962»",
+        "en": "Front of Bodega Guerola with its flower-filled balcony, yellow awning and “desde 1962” sign",
+        "de": "Fassade der Bodega Guerola mit Blumenbalkon, gelber Markise und dem Schriftzug „desde 1962“",
+        "fr": "Façade de la Bodega Guerola avec balcon fleuri, store jaune et l’inscription « desde 1962 »",
+        "ru": "Фасад Bodega Guerola: балкон с цветами, жёлтый навес и надпись «desde 1962»"
+      }
+    },
+    {
+      "id": "batch-04-32",
+      "originale": [
+        "IMG_7458.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: nuova scheda da creare (Calle de las Mercedes)",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g32-taberna-1830-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 213
+        },
+        {
+          "src": "assets/gallery/batch-04/g32-taberna-1830-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 83
+        },
+        {
+          "src": "assets/gallery/batch-04/g32-taberna-1830-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 236
+        },
+        {
+          "src": "assets/gallery/batch-04/g32-taberna-1830-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 108
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g32-taberna-1830-horizontal-1450.webp",
+      "title": {
+        "es": "Taberna 1830",
+        "it": "Taberna 1830",
+        "en": "Taberna 1830",
+        "de": "Taberna 1830",
+        "fr": "Taberna 1830",
+        "ru": "Taberna 1830"
+      },
+      "alt": {
+        "es": "Exterior de Taberna 1830 con su rótulo de madera y un naranjo delante",
+        "it": "Esterno di Taberna 1830 con l’insegna in legno e un albero di arance davanti",
+        "en": "Outside Taberna 1830, with its wooden sign and an orange tree in front",
+        "de": "Taberna 1830 von außen, mit Holzschild und einem Orangenbaum davor",
+        "fr": "L’extérieur de la Taberna 1830, avec son enseigne en bois et un oranger devant",
+        "ru": "Taberna 1830 снаружи: деревянная вывеска и апельсиновое дерево"
+      }
+    },
+    {
+      "id": "batch-04-33",
+      "originale": [
+        "IMG_7460.jpeg",
+        "IMG_7459.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · Stories, appena confermi il nome della via",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g33-pasaje-arcos-amarillos-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 207
+        },
+        {
+          "src": "assets/gallery/batch-04/g33-pasaje-arcos-amarillos-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 82
+        },
+        {
+          "src": "assets/gallery/batch-04/g33-pasaje-arcos-amarillos-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 238
+        },
+        {
+          "src": "assets/gallery/batch-04/g33-pasaje-arcos-amarillos-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 107
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g33-pasaje-arcos-amarillos-horizontal-1450.webp",
+      "title": {
+        "es": "Arcos y macetas",
+        "it": "Archi e fioriere",
+        "en": "Arches and planters",
+        "de": "Bögen und Pflanzkübel",
+        "fr": "Arcades et jardinières",
+        "ru": "Арки и цветники"
+      },
+      "alt": {
+        "es": "Pasaje peatonal con casas blancas, arcos amarillos y jardineras con plantas",
+        "it": "Passaggio pedonale con case bianche, archi gialli e fioriere",
+        "en": "Pedestrian lane with white houses, yellow arches and planters",
+        "de": "Fußgängergasse mit weißen Häusern, gelben Bögen und Pflanzkübeln",
+        "fr": "Passage piéton bordé de maisons blanches, d’arcades jaunes et de jardinières",
+        "ru": "Пешеходный переулок: белые дома, жёлтые арки и цветники"
+      }
+    },
+    {
+      "id": "batch-04-34",
+      "originale": [
+        "IMG_7465.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: scheda Cozy Inns, immagine principale",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g34-cozy-inns-cafe-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 76
+        },
+        {
+          "src": "assets/gallery/batch-04/g34-cozy-inns-cafe-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 32
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g34-cozy-inns-cafe-horizontal-1450.webp",
+      "title": {
+        "es": "Un café en Cozy Inns",
+        "it": "Un caffè da Cozy Inns",
+        "en": "Coffee at Cozy Inns",
+        "de": "Kaffee im Cozy Inns",
+        "fr": "Un café chez Cozy Inns",
+        "ru": "Кофе в Cozy Inns"
+      },
+      "alt": {
+        "es": "Taza azul de Cozy Inns con café sobre una mesa de madera",
+        "it": "Tazza azzurra di Cozy Inns con il caffè su un tavolo di legno",
+        "en": "Blue Cozy Inns cup of coffee on a wooden table",
+        "de": "Blaue Cozy-Inns-Tasse mit Kaffee auf einem Holztisch",
+        "fr": "Tasse bleue Cozy Inns avec du café sur une table en bois",
+        "ru": "Голубая чашка кофе Cozy Inns на деревянном столе"
+      }
+    },
+    {
+      "id": "batch-04-35",
+      "originale": [
+        "IMG_7463.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: scheda Cozy Inns",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g35-cozy-inns-terraza-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 167
+        },
+        {
+          "src": "assets/gallery/batch-04/g35-cozy-inns-terraza-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 71
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g35-cozy-inns-terraza-horizontal-1450.webp",
+      "title": {
+        "es": "La terraza de Cozy Inns",
+        "it": "La terrazza di Cozy Inns",
+        "en": "The Cozy Inns terrace",
+        "de": "Die Terrasse des Cozy Inns",
+        "fr": "La terrasse de Cozy Inns",
+        "ru": "Терраса Cozy Inns"
+      },
+      "alt": {
+        "es": "Techo de madera y lámparas de fibra natural en la terraza cubierta de Cozy Inns",
+        "it": "Tetto in legno e lampade in fibra naturale nella terrazza coperta di Cozy Inns",
+        "en": "Wooden roof and natural-fibre lamps on the covered terrace at Cozy Inns",
+        "de": "Holzdach und Naturfaserlampen auf der überdachten Terrasse des Cozy Inns",
+        "fr": "Toit en bois et lampes en fibre naturelle sur la terrasse couverte de Cozy Inns",
+        "ru": "Деревянная крыша и плетёные лампы на крытой террасе Cozy Inns"
+      }
+    },
+    {
+      "id": "batch-04-36",
+      "originale": [
+        "IMG_7464.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: scheda Cozy Inns · Gallery",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g36-cozy-inns-lamparas-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 213
+        },
+        {
+          "src": "assets/gallery/batch-04/g36-cozy-inns-lamparas-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 101
+        },
+        {
+          "src": "assets/gallery/batch-04/g36-cozy-inns-lamparas-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 246
+        },
+        {
+          "src": "assets/gallery/batch-04/g36-cozy-inns-lamparas-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 125
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g36-cozy-inns-lamparas-horizontal-1450.webp",
+      "title": {
+        "es": "Luz cálida",
+        "it": "Luce calda",
+        "en": "Warm light",
+        "de": "Warmes Licht",
+        "fr": "Lumière chaude",
+        "ru": "Тёплый свет"
+      },
+      "alt": {
+        "es": "Lámparas trenzadas de fibra natural encendidas entre plantas colgantes",
+        "it": "Lampade intrecciate in fibra naturale accese tra piante pendenti",
+        "en": "Lit woven natural-fibre lamps among hanging plants",
+        "de": "Leuchtende geflochtene Naturfaserlampen zwischen Hängepflanzen",
+        "fr": "Lampes tressées en fibre naturelle allumées parmi des plantes suspendues",
+        "ru": "Плетёные лампы среди свисающих растений"
+      }
+    },
+    {
+      "id": "batch-04-37",
+      "originale": [
+        "IMG_7466.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · Story di Natale",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g37-bajondillo-sol-de-manana-vertical-1098.webp",
+          "w": 1098,
+          "h": 1372,
+          "kb": 159
+        },
+        {
+          "src": "assets/gallery/batch-04/g37-bajondillo-sol-de-manana-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 68
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g37-bajondillo-sol-de-manana-vertical-1098.webp",
+      "title": {
+        "es": "El sol entre los balcones",
+        "it": "Il sole tra i balconi",
+        "en": "Sun between the balconies",
+        "de": "Sonne zwischen den Balkonen",
+        "fr": "Le soleil entre les balcons",
+        "ru": "Солнце между балконами"
+      },
+      "alt": {
+        "es": "El sol asoma sobre una calle de balcones y adornos navideños en El Bajondillo",
+        "it": "Il sole spunta sopra una via di balconi e decorazioni natalizie a El Bajondillo",
+        "en": "The sun breaks over a street of balconies and Christmas decorations in El Bajondillo",
+        "de": "Die Sonne über einer Straße mit Balkonen und Weihnachtsschmuck in El Bajondillo",
+        "fr": "Le soleil apparaît au-dessus d’une rue de balcons et de décorations de Noël à El Bajondillo",
+        "ru": "Солнце над улицей с балконами и рождественскими украшениями в Эль-Бахондильо"
+      }
+    },
+    {
+      "id": "batch-04-38",
+      "originale": [
+        "IMG_7468.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · El Bajondillo",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g38-hostal-micaela-fachada-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 162
+        },
+        {
+          "src": "assets/gallery/batch-04/g38-hostal-micaela-fachada-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 62
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g38-hostal-micaela-fachada-vertical-1200.webp",
+      "title": {
+        "es": "Micaela",
+        "it": "Micaela",
+        "en": "Micaela",
+        "de": "Micaela",
+        "fr": "Micaela",
+        "ru": "Micaela"
+      },
+      "alt": {
+        "es": "Fachada blanca y azul del hostal Micaela con adornos navideños en primer plano",
+        "it": "Facciata bianca e blu dell’hostal Micaela con decorazioni natalizie in primo piano",
+        "en": "White and blue front of the Micaela hostal with Christmas decorations in the foreground",
+        "de": "Weiß-blaue Fassade des Hostals Micaela mit Weihnachtsschmuck im Vordergrund",
+        "fr": "Façade blanche et bleue de l’hostal Micaela, décorations de Noël au premier plan",
+        "ru": "Бело-синий фасад хостала Micaela, на переднем плане рождественские украшения"
+      }
+    },
+    {
+      "id": "batch-04-39",
+      "originale": [
+        "IMG_7467.jpeg"
+      ],
+      "category": "everyday",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Home: info pratiche «Moverse por la ciudad»",
+      "files": [
+        {
+          "src": "assets/gallery/batch-04/g39-senales-torre-pimentel-ascensor-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 113
+        },
+        {
+          "src": "assets/gallery/batch-04/g39-senales-torre-pimentel-ascensor-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 50
+        },
+        {
+          "src": "assets/gallery/batch-04/g39-senales-torre-pimentel-ascensor-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 150
+        },
+        {
+          "src": "assets/gallery/batch-04/g39-senales-torre-pimentel-ascensor-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 64
+        }
+      ],
+      "src": "../assets/gallery/batch-04/g39-senales-torre-pimentel-ascensor-horizontal-1450.webp",
+      "title": {
+        "es": "Por dónde seguir",
+        "it": "Da che parte andare",
+        "en": "Which way to go",
+        "de": "Wohin jetzt?",
+        "fr": "Par où continuer",
+        "ru": "Куда идти дальше"
+      },
+      "alt": {
+        "es": "Señales hacia el ascensor al centro, el centro de interpretación turística y la Torre de Pimentel",
+        "it": "Cartelli per l’ascensore verso il centro, il centro di interpretazione turistica e la Torre de Pimentel",
+        "en": "Signs for the lift to the town centre, the tourist interpretation centre and Torre de Pimentel",
+        "de": "Wegweiser zum Aufzug ins Zentrum, zum touristischen Interpretationszentrum und zur Torre de Pimentel",
+        "fr": "Panneaux vers l’ascenseur du centre, le centre d’interprétation touristique et la Torre de Pimentel",
+        "ru": "Указатели: лифт в центр, туристический центр и башня Торре-де-Пиментель"
+      }
+    }
+  ]
+}
