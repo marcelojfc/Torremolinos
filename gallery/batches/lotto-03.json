@@ -589,7 +589,7 @@
       "category": "food",
       "provenance": "user_photo",
       "publicationStatus": "pending_review",
-      "destinazione": "Mangiare: card Cozzy Inn Gastro Bar",
+      "destinazione": "Mangiare: scheda Cozy Inns",
       "files": [
         {
           "src": "assets/gallery/batch-03/g30-cozzy-inn-interior-horizontal-1450.webp",
@@ -618,22 +618,22 @@
       ],
       "src": "../assets/gallery/batch-03/g30-cozzy-inn-interior-horizontal-1450.webp",
       "title": {
-        "es": "Cozzy Inn",
-        "it": "Cozzy Inn",
-        "en": "Cozzy Inn",
-        "de": "Cozzy Inn",
-        "fr": "Cozzy Inn",
-        "ru": "Cozzy Inn"
+        "es": "Cozy Inns",
+        "it": "Cozy Inns",
+        "en": "Cozy Inns",
+        "de": "Cozy Inns",
+        "fr": "Cozy Inns",
+        "ru": "Cozy Inns"
       },
       "alt": {
-        "es": "Interior de Cozzy Inn con mesas de madera, panel de bambú iluminado y lámpara con vegetación",
-        "it": "Interno di Cozzy Inn con tavoli in legno, pannello di bambù illuminato e lampadario con vegetazione",
-        "en": "Inside Cozzy Inn: wooden tables, a lit bamboo panel and a chandelier trimmed with greenery",
-        "de": "Innenraum des Cozzy Inn mit Holztischen, beleuchtetem Bambuspaneel und begrüntem Kronleuchter",
-        "fr": "Intérieur du Cozzy Inn avec tables en bois, panneau de bambou éclairé et lustre végétalisé",
-        "ru": "Зал Cozzy Inn: деревянные столы, подсвеченное бамбуковое панно и люстра с зеленью"
+        "es": "Interior de Cozy Inns con mesas de madera, panel de bambú iluminado y lámpara con vegetación",
+        "it": "Interno di Cozy Inns con tavoli in legno, pannello di bambù illuminato e lampadario con vegetazione",
+        "en": "Inside Cozy Inns: wooden tables, a lit bamboo panel and a chandelier trimmed with greenery",
+        "de": "Innenraum des Cozy Inns mit Holztischen, beleuchtetem Bambuspaneel und begrüntem Kronleuchter",
+        "fr": "Intérieur du Cozy Inns avec tables en bois, panneau de bambou éclairé et lustre végétalisé",
+        "ru": "Зал Cozy Inns: деревянные столы, подсвеченное бамбуковое панно и люстра с зеленью"
       },
-      "verification": "venue_permission_to_confirm"
+      "verification": "publication_approved_by_MF_2026-12-29"
     }
   ]
 }

@@ -21,8 +21,8 @@ Solo ritaglio, correzione della luce, conversione sRGB e compressione WebP; EXIF
 | g27 | In fondo, il mare | Gallery · Stories |
 | g28 | La Bodega | Mangiare: solo se aggiungi una scheda La Bodega |
 | g29 | Plaza Costa del Sol | Home · Agenda |
-| g30 | Cozzy Inn | Mangiare: card Cozzy Inn Gastro Bar |
+| g30 | Cozy Inns | Mangiare: scheda Cozy Inns |
 
-Da confermare: consenso di Cozzy Inn alla pubblicazione degli interni (g30).
+Cozy Inns (g30): pubblicazione approvata da MF il 29 dicembre 2026.
 
 Catalogo con titoli e testi alternativi in sei lingue: [scheda lotto 03](../../../gallery/batches/lotto-03.json).
