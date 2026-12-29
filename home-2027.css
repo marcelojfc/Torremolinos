@@ -236,6 +236,12 @@ figcaption small{color:var(--soft);font-size:.875rem;font-weight:400}
 .infocard{display:grid;align-content:start;gap:10px;background:#fff}
 .infocard h3{color:var(--ink);font-size:clamp(1.4rem,2vw,1.95rem);letter-spacing:-.028em}
 .infocard a{justify-self:start}
+.lift-feature{display:grid;grid-template-columns:7fr 5fr;margin-top:clamp(36px,4vw,64px);border-radius:var(--round);overflow:hidden;background:var(--tint)}
+.lift-photo{margin:0;min-height:clamp(240px,30vw,460px);position:relative}
+.lift-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+.lift-copy{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:clamp(24px,4vw,64px)}
+.lift-copy h3{font-size:clamp(1.5rem,2.6vw,2.4rem);line-height:1.08;letter-spacing:-.03em}
+.lift-copy small{color:var(--soft);font-size:.875rem}
 .review-essential-map{display:grid;justify-items:start;gap:10px;margin-top:clamp(28px,3vw,48px)}
 .note-small{color:var(--soft);font-size:.9375rem}
 .map-placeholder{width:100%;height:min(62vh,560px);border-radius:var(--round);overflow:hidden;background:var(--tint)}
@@ -285,7 +291,7 @@ figcaption small{color:var(--soft);font-size:.875rem;font-weight:400}
  .hero-photo::before{background-image:url(assets/photos/hero-apple-2026-mobile.webp);background-position:center 40%}
  .hero-cta-row{display:grid;justify-items:center;gap:4px;padding-block:20px 0}
  .hero-cta-main{width:100%;min-height:54px}
- .hero-after-copy,.today,.agenda-home-copy,.sectop,.photo-diary-head,.nogalera-feature,.photo-diary-grid,.magazine-grid,.l8-season-promo,.music-shell,.info-grid{grid-template-columns:minmax(0,1fr)}
+ .hero-after-copy,.today,.agenda-home-copy,.sectop,.photo-diary-head,.nogalera-feature,.photo-diary-grid,.magazine-grid,.l8-season-promo,.music-shell,.info-grid,.lift-feature{grid-template-columns:minmax(0,1fr)}
  .searchbar{padding-left:18px}
  .searchbar input{font-size:1rem}
  .searchbar button{padding-inline:1.1em}
@@ -311,6 +317,7 @@ figcaption small{color:var(--soft);font-size:.875rem;font-weight:400}
  .l8-season-promo-photo{order:-1}
  .music-art{order:-1;min-height:62vw}
  .info-grid{gap:36px}
+ .lift-photo{min-height:0;aspect-ratio:3/2}
  .footer-pro-columns{grid-template-columns:1fr 1fr;gap:32px 16px}
  .mobilebar{position:fixed;inset:auto 0 0;z-index:35;display:grid;grid-template-columns:repeat(5,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom));background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%)}
  .mobilebar button{display:grid;justify-items:center;align-content:center;gap:3px;min-height:56px;padding:0;border:0;background:none;font-size:.75rem;font-weight:600}
