@@ -592,31 +592,31 @@
       "destinazione": "Mangiare: scheda Cozy Inns",
       "files": [
         {
-          "src": "assets/gallery/batch-03/g30-cozzy-inn-interior-horizontal-1450.webp",
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-horizontal-1450.webp",
           "w": 1450,
           "h": 967,
           "kb": 176
         },
         {
-          "src": "assets/gallery/batch-03/g30-cozzy-inn-interior-horizontal-800.webp",
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-horizontal-800.webp",
           "w": 800,
           "h": 534,
           "kb": 69
         },
         {
-          "src": "assets/gallery/batch-03/g30-cozzy-inn-interior-vertical-1200.webp",
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-vertical-1200.webp",
           "w": 1200,
           "h": 1500,
           "kb": 229
         },
         {
-          "src": "assets/gallery/batch-03/g30-cozzy-inn-interior-vertical-640.webp",
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-vertical-640.webp",
           "w": 640,
           "h": 800,
           "kb": 80
         }
       ],
-      "src": "../assets/gallery/batch-03/g30-cozzy-inn-interior-horizontal-1450.webp",
+      "src": "../assets/gallery/batch-03/g30-cozy-inns-interior-horizontal-1450.webp",
       "title": {
         "es": "Cozy Inns",
         "it": "Cozy Inns",
