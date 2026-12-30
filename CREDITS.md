@@ -68,7 +68,7 @@ La selezione non costituisce un calendario di disponibilità in tempo reale. Le 
 - Daddy Week, date discordanti nelle descrizioni secondarie, **non confermate**: https://gaymap.es/en/events/torremolinos/daddy-week-torremolinos/
 - Eventi comunali: https://www.torremolinoscultura.es/eventos
 - Guadalupe Bajondillo e Nogalera, guida comunale Ruta de la Tapa 2025: https://turismotorremolinos.es/wp-content/uploads/2025/11/Ruta-Tapa-Torremolinos_2025_Tapas.pdf
-- Cozzy Inn / Cozy Inns, sito operatore: https://torremolinoscozyinns.com/cafeteria-gastro-bar-bajondillo-beach/
+- Cozy Inns, sito operatore: https://torremolinoscozyinns.com/cafeteria-gastro-bar-bajondillo-beach/
 - ANDALUZ, indirizzo verificato da scheda pubblica. **Il concept attuale dichiarato nel progetto non equivale a una verifica del menù.**
 - Altre attività in `comer/data.js`: riferimenti per singola scheda, senza recensire o classificare oggettivamente i locali.
 

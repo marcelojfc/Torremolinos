@@ -1,0 +1,639 @@
+{
+  "batch": "03",
+  "status": "uploaded_not_published",
+  "date": "2026-12-29",
+  "notes": "14 soggetti scattati da MF il 29 dicembre 2026 a Torremolinos. File WebP presenti in assets/gallery/batch-03. Nessuna pagina li usa ancora: collegarli solo dopo la validazione di MF. Solo ritaglio, luce, conversione sRGB e compressione; EXIF rimossi.",
+  "items": [
+    {
+      "id": "batch-03-17",
+      "originale": "IMG_7477.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Home: card Calle San Miguel · Story di Natale",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g17-calle-san-miguel-navidad-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 220
+        },
+        {
+          "src": "assets/gallery/batch-03/g17-calle-san-miguel-navidad-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 91
+        },
+        {
+          "src": "assets/gallery/batch-03/g17-calle-san-miguel-navidad-vertical-1120.webp",
+          "w": 1120,
+          "h": 1400,
+          "kb": 245
+        },
+        {
+          "src": "assets/gallery/batch-03/g17-calle-san-miguel-navidad-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 102
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g17-calle-san-miguel-navidad-horizontal-1450.webp",
+      "title": {
+        "es": "Calle San Miguel en Navidad",
+        "it": "Calle San Miguel a Natale",
+        "en": "Calle San Miguel at Christmas",
+        "de": "Calle San Miguel zu Weihnachten",
+        "fr": "La Calle San Miguel à Noël",
+        "ru": "Улица Сан-Мигель на Рождество"
+      },
+      "alt": {
+        "es": "Adornos navideños sobre la Calle San Miguel, con tiendas y balcones a ambos lados",
+        "it": "Decorazioni natalizie sopra Calle San Miguel, con negozi e balconi ai due lati",
+        "en": "Christmas decorations above Calle San Miguel, with shops and balconies on both sides",
+        "de": "Weihnachtsschmuck über der Calle San Miguel, mit Geschäften und Balkonen auf beiden Seiten",
+        "fr": "Décorations de Noël au-dessus de la Calle San Miguel, entre boutiques et balcons",
+        "ru": "Рождественские украшения над улицей Сан-Мигель, по сторонам магазины и балконы"
+      }
+    },
+    {
+      "id": "batch-03-18",
+      "originale": "IMG_7484.jpeg",
+      "category": "everyday",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: immagine di sezione · Gallery",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g18-terraza-azul-plaza-costa-del-sol-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 143
+        },
+        {
+          "src": "assets/gallery/batch-03/g18-terraza-azul-plaza-costa-del-sol-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 61
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g18-terraza-azul-plaza-costa-del-sol-horizontal-1450.webp",
+      "title": {
+        "es": "Terraza en azul",
+        "it": "Terrazza in blu",
+        "en": "A terrace in blue",
+        "de": "Terrasse in Blau",
+        "fr": "Terrasse en bleu",
+        "ru": "Терраса в синем"
+      },
+      "alt": {
+        "es": "Mesas redondas y sillas azules en una terraza de la Plaza Costa del Sol",
+        "it": "Tavolini rotondi e sedie blu in una terrazza di Plaza Costa del Sol",
+        "en": "Round blue tables and chairs on a terrace in Plaza Costa del Sol",
+        "de": "Runde blaue Tische und Stühle auf einer Terrasse an der Plaza Costa del Sol",
+        "fr": "Tables rondes et chaises bleues en terrasse sur la Plaza Costa del Sol",
+        "ru": "Круглые синие столики и стулья на террасе на площади Коста-дель-Соль"
+      }
+    },
+    {
+      "id": "batch-03-19",
+      "originale": "IMG_7475.jpeg",
+      "category": "everyday",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare · Gallery",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g19-sillas-plaza-costa-del-sol-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 236
+        },
+        {
+          "src": "assets/gallery/batch-03/g19-sillas-plaza-costa-del-sol-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 94
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g19-sillas-plaza-costa-del-sol-horizontal-1450.webp",
+      "title": {
+        "es": "Un sitio al sol",
+        "it": "Un posto al sole",
+        "en": "A seat in the sun",
+        "de": "Ein Platz an der Sonne",
+        "fr": "Une place au soleil",
+        "ru": "Место под солнцем"
+      },
+      "alt": {
+        "es": "Sillas de mimbre con tejido de cuadros en una terraza de la Plaza Costa del Sol",
+        "it": "Sedie intrecciate a quadretti in una terrazza di Plaza Costa del Sol",
+        "en": "Checked woven chairs on a terrace in Plaza Costa del Sol",
+        "de": "Karierte Flechtstühle auf einer Terrasse an der Plaza Costa del Sol",
+        "fr": "Chaises tressées à damier en terrasse sur la Plaza Costa del Sol",
+        "ru": "Плетёные стулья в клетку на террасе на площади Коста-дель-Соль"
+      }
+    },
+    {
+      "id": "batch-03-20",
+      "originale": "IMG_7483.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · guida del centro",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g20-clock-tower-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 142
+        },
+        {
+          "src": "assets/gallery/batch-03/g20-clock-tower-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 57
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g20-clock-tower-vertical-1200.webp",
+      "title": {
+        "es": "Clock Tower",
+        "it": "Clock Tower",
+        "en": "Clock Tower",
+        "de": "Clock Tower",
+        "fr": "Clock Tower",
+        "ru": "Clock Tower"
+      },
+      "alt": {
+        "es": "Fachada del bar Clock Tower con su reloj y un mural de colores en el lateral",
+        "it": "Facciata del bar Clock Tower con l’orologio e un murale colorato sul lato",
+        "en": "Front of the Clock Tower bar with its clock and a colourful mural on the side",
+        "de": "Fassade der Bar Clock Tower mit Uhr und buntem Wandbild an der Seite",
+        "fr": "Façade du bar Clock Tower avec son horloge et une fresque colorée sur le côté",
+        "ru": "Фасад бара Clock Tower с часами и ярким муралом сбоку"
+      }
+    },
+    {
+      "id": "batch-03-21",
+      "originale": "IMG_7489.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Home: card El Bajondillo · Gallery",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g21-bajondillo-letrero-tortola-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 113
+        },
+        {
+          "src": "assets/gallery/batch-03/g21-bajondillo-letrero-tortola-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 54
+        },
+        {
+          "src": "assets/gallery/batch-03/g21-bajondillo-letrero-tortola-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 123
+        },
+        {
+          "src": "assets/gallery/batch-03/g21-bajondillo-letrero-tortola-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 47
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g21-bajondillo-letrero-tortola-horizontal-1450.webp",
+      "title": {
+        "es": "A la playa, por aquí",
+        "it": "Alla spiaggia, di qua",
+        "en": "This way to the beach",
+        "de": "Hier geht’s zum Strand",
+        "fr": "La plage, c’est par ici",
+        "ru": "К пляжу — сюда"
+      },
+      "alt": {
+        "es": "Una tórtola posada sobre el letrero de cerámica de El Bajondillo, con la flecha hacia la playa",
+        "it": "Una tortora sull’insegna in ceramica di El Bajondillo, con la freccia verso la spiaggia",
+        "en": "A dove perched on the El Bajondillo ceramic sign, its arrow pointing to the beach",
+        "de": "Eine Taube auf dem Keramikschild El Bajondillo mit dem Pfeil zum Strand",
+        "fr": "Une tourterelle posée sur le panneau en céramique d’El Bajondillo, flèche vers la plage",
+        "ru": "Горлица на керамическом указателе Эль-Бахондильо со стрелкой к пляжу"
+      }
+    },
+    {
+      "id": "batch-03-22",
+      "originale": "IMG_7502.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · El Bajondillo",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g22-casa-dolorsitas-bajondillo-horizontal-1125.webp",
+          "w": 1125,
+          "h": 750,
+          "kb": 84
+        },
+        {
+          "src": "assets/gallery/batch-03/g22-casa-dolorsitas-bajondillo-horizontal-800.webp",
+          "w": 800,
+          "h": 533,
+          "kb": 51
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g22-casa-dolorsitas-bajondillo-horizontal-1125.webp",
+      "title": {
+        "es": "Casa Dolorsitas",
+        "it": "Casa Dolorsitas",
+        "en": "Casa Dolorsitas",
+        "de": "Casa Dolorsitas",
+        "fr": "Casa Dolorsitas",
+        "ru": "Casa Dolorsitas"
+      },
+      "alt": {
+        "es": "Azulejo de la Casa Dolorsitas, Calle Bajondillo 6, entre macetas azules sobre una pared encalada",
+        "it": "Pannello di azulejos di Casa Dolorsitas, Calle Bajondillo 6, tra vasi blu su un muro bianco",
+        "en": "Tile panel of Casa Dolorsitas, Calle Bajondillo 6, between blue flowerpots on a whitewashed wall",
+        "de": "Fliesenbild der Casa Dolorsitas, Calle Bajondillo 6, zwischen blauen Blumentöpfen an weißer Wand",
+        "fr": "Panneau d’azulejos de la Casa Dolorsitas, Calle Bajondillo 6, entre des pots bleus sur un mur blanc",
+        "ru": "Панно из изразцов Casa Dolorsitas, улица Бахондильо, 6, между синими горшками на белой стене"
+      }
+    },
+    {
+      "id": "batch-03-23",
+      "originale": "IMG_7498.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · El Bajondillo",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g23-hostal-micaela-1972-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 111
+        },
+        {
+          "src": "assets/gallery/batch-03/g23-hostal-micaela-1972-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 44
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g23-hostal-micaela-1972-horizontal-1450.webp",
+      "title": {
+        "es": "Desde 1972",
+        "it": "Dal 1972",
+        "en": "Since 1972",
+        "de": "Seit 1972",
+        "fr": "Depuis 1972",
+        "ru": "С 1972 года"
+      },
+      "alt": {
+        "es": "Pared encalada con los azulejos «Hostal Micaela, año 1972», una figura de San Miguel y un plato de cerámica",
+        "it": "Muro bianco con le piastrelle «Hostal Micaela, año 1972», una figura di San Miguel e un piatto in ceramica",
+        "en": "Whitewashed wall with tiles reading “Hostal Micaela, año 1972”, a San Miguel figure and a ceramic plate",
+        "de": "Weiße Wand mit Fliesen „Hostal Micaela, año 1972“, einer Figur des San Miguel und einem Keramikteller",
+        "fr": "Mur blanc avec les carreaux « Hostal Micaela, año 1972 », une figure de San Miguel et une assiette en céramique",
+        "ru": "Белая стена с плиткой «Hostal Micaela, año 1972», фигурой Сан-Мигеля и керамической тарелкой"
+      }
+    },
+    {
+      "id": "batch-03-24",
+      "originale": "IMG_7497.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Story di Natale · El Bajondillo",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g24-bajondillo-adornos-navidad-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 154
+        },
+        {
+          "src": "assets/gallery/batch-03/g24-bajondillo-adornos-navidad-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 71
+        },
+        {
+          "src": "assets/gallery/batch-03/g24-bajondillo-adornos-navidad-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 182
+        },
+        {
+          "src": "assets/gallery/batch-03/g24-bajondillo-adornos-navidad-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 81
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g24-bajondillo-adornos-navidad-horizontal-1450.webp",
+      "title": {
+        "es": "Navidad en El Bajondillo",
+        "it": "Natale a El Bajondillo",
+        "en": "Christmas in El Bajondillo",
+        "de": "Weihnachten in El Bajondillo",
+        "fr": "Noël à El Bajondillo",
+        "ru": "Рождество в Эль-Бахондильо"
+      },
+      "alt": {
+        "es": "Estrellas y adornos navideños entre farolas, casas blancas y rejas azules en El Bajondillo",
+        "it": "Stelle e decorazioni natalizie tra lampioni, case bianche e ringhiere blu a El Bajondillo",
+        "en": "Stars and Christmas decorations among street lamps, white houses and blue railings in El Bajondillo",
+        "de": "Sterne und Weihnachtsschmuck zwischen Laternen, weißen Häusern und blauen Gittern in El Bajondillo",
+        "fr": "Étoiles et décorations de Noël entre lampadaires, maisons blanches et grilles bleues à El Bajondillo",
+        "ru": "Звёзды и рождественские украшения среди фонарей, белых домов и синих решёток в Эль-Бахондильо"
+      }
+    },
+    {
+      "id": "batch-03-25",
+      "originale": "IMG_7496.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · Stories",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g25-balcones-azulejos-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 198
+        },
+        {
+          "src": "assets/gallery/batch-03/g25-balcones-azulejos-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 82
+        },
+        {
+          "src": "assets/gallery/batch-03/g25-balcones-azulejos-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 234
+        },
+        {
+          "src": "assets/gallery/batch-03/g25-balcones-azulejos-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 99
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g25-balcones-azulejos-horizontal-1450.webp",
+      "title": {
+        "es": "Balcones con azulejos",
+        "it": "Balconi con azulejos",
+        "en": "Tiled balconies",
+        "de": "Balkone mit Fliesen",
+        "fr": "Balcons aux azulejos",
+        "ru": "Балконы с изразцами"
+      },
+      "alt": {
+        "es": "Fachada ocre con balcones decorados con azulejos y toldos de rayas azules",
+        "it": "Facciata ocra con balconi decorati da azulejos e tende a righe blu",
+        "en": "Ochre façade with tiled balconies and blue-striped awnings",
+        "de": "Ockerfarbene Fassade mit gefliesten Balkonen und blau gestreiften Markisen",
+        "fr": "Façade ocre aux balcons ornés d’azulejos et stores à rayures bleues",
+        "ru": "Охристый фасад с балконами в изразцах и навесами в синюю полоску"
+      }
+    },
+    {
+      "id": "batch-03-26",
+      "originale": "IMG_7469.jpeg",
+      "category": "everyday",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Home: info pratiche «Moverse por la ciudad»",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g26-ascensor-a-la-playa-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 100
+        },
+        {
+          "src": "assets/gallery/batch-03/g26-ascensor-a-la-playa-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 40
+        },
+        {
+          "src": "assets/gallery/batch-03/g26-ascensor-a-la-playa-vertical-1190.webp",
+          "w": 1190,
+          "h": 1487,
+          "kb": 100
+        },
+        {
+          "src": "assets/gallery/batch-03/g26-ascensor-a-la-playa-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 38
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g26-ascensor-a-la-playa-horizontal-1450.webp",
+      "title": {
+        "es": "El ascensor a la playa",
+        "it": "L’ascensore per la spiaggia",
+        "en": "The lift to the beach",
+        "de": "Der Aufzug zum Strand",
+        "fr": "L’ascenseur vers la plage",
+        "ru": "Лифт к пляжу"
+      },
+      "alt": {
+        "es": "Entrada del ascensor a la playa, con el cartel en español e inglés",
+        "it": "Ingresso dell’ascensore per la spiaggia, con il cartello in spagnolo e inglese",
+        "en": "Entrance to the lift to the beach, with its sign in Spanish and English",
+        "de": "Eingang zum Strandaufzug mit Schild auf Spanisch und Englisch",
+        "fr": "Entrée de l’ascenseur vers la plage, avec son panneau en espagnol et en anglais",
+        "ru": "Вход в лифт к пляжу с вывеской на испанском и английском"
+      }
+    },
+    {
+      "id": "batch-03-27",
+      "originale": "IMG_7506.jpeg",
+      "category": "everyday",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · Stories",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g27-calle-hacia-el-mar-horizontal-1230.webp",
+          "w": 1230,
+          "h": 820,
+          "kb": 166
+        },
+        {
+          "src": "assets/gallery/batch-03/g27-calle-hacia-el-mar-horizontal-800.webp",
+          "w": 800,
+          "h": 533,
+          "kb": 80
+        },
+        {
+          "src": "assets/gallery/batch-03/g27-calle-hacia-el-mar-vertical-1170.webp",
+          "w": 1170,
+          "h": 1462,
+          "kb": 212
+        },
+        {
+          "src": "assets/gallery/batch-03/g27-calle-hacia-el-mar-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 79
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g27-calle-hacia-el-mar-horizontal-1230.webp",
+      "title": {
+        "es": "Al final, el mar",
+        "it": "In fondo, il mare",
+        "en": "At the end, the sea",
+        "de": "Am Ende das Meer",
+        "fr": "Au bout, la mer",
+        "ru": "В конце улицы — море"
+      },
+      "alt": {
+        "es": "Calle con palmeras y un gran edificio de balcones que baja hasta el mar",
+        "it": "Strada con palme e un grande edificio pieno di balconi che scende fino al mare",
+        "en": "Palm-lined street beside a large balconied building, running down to the sea",
+        "de": "Palmenstraße an einem großen Gebäude mit Balkonen, die zum Meer führt",
+        "fr": "Rue bordée de palmiers et d’un grand immeuble à balcons, descendant vers la mer",
+        "ru": "Улица с пальмами вдоль большого дома с балконами, ведущая к морю"
+      }
+    },
+    {
+      "id": "batch-03-28",
+      "originale": "IMG_7473.jpeg",
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: solo se aggiungi una scheda La Bodega",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g28-la-bodega-vertical-1180.webp",
+          "w": 1180,
+          "h": 1475,
+          "kb": 197
+        },
+        {
+          "src": "assets/gallery/batch-03/g28-la-bodega-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 77
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g28-la-bodega-vertical-1180.webp",
+      "title": {
+        "es": "La Bodega",
+        "it": "La Bodega",
+        "en": "La Bodega",
+        "de": "La Bodega",
+        "fr": "La Bodega",
+        "ru": "La Bodega"
+      },
+      "alt": {
+        "es": "Terraza de La Bodega con mesas altas blancas y taburetes de madera",
+        "it": "Terrazza de La Bodega con tavoli alti bianchi e sgabelli di legno",
+        "en": "La Bodega’s terrace with tall white tables and wooden stools",
+        "de": "Terrasse von La Bodega mit weißen Stehtischen und Holzhockern",
+        "fr": "Terrasse de La Bodega avec tables hautes blanches et tabourets en bois",
+        "ru": "Терраса La Bodega с высокими белыми столами и деревянными табуретами"
+      }
+    },
+    {
+      "id": "batch-03-29",
+      "originale": "IMG_7475.jpeg",
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Home · Agenda",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g29-plaza-costa-del-sol-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 103
+        },
+        {
+          "src": "assets/gallery/batch-03/g29-plaza-costa-del-sol-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 42
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g29-plaza-costa-del-sol-horizontal-1450.webp",
+      "title": {
+        "es": "Plaza Costa del Sol",
+        "it": "Plaza Costa del Sol",
+        "en": "Plaza Costa del Sol",
+        "de": "Plaza Costa del Sol",
+        "fr": "Plaza Costa del Sol",
+        "ru": "Площадь Коста-дель-Соль"
+      },
+      "alt": {
+        "es": "La Plaza Costa del Sol bajo un cielo azul, con su pérgola blanca, árboles y edificios",
+        "it": "Plaza Costa del Sol sotto un cielo azzurro, con la pergola bianca, gli alberi e gli edifici",
+        "en": "Plaza Costa del Sol under a blue sky, with its white pergola, trees and buildings",
+        "de": "Die Plaza Costa del Sol unter blauem Himmel, mit weißer Pergola, Bäumen und Gebäuden",
+        "fr": "La Plaza Costa del Sol sous un ciel bleu, avec sa pergola blanche, ses arbres et ses immeubles",
+        "ru": "Площадь Коста-дель-Соль под голубым небом: белая пергола, деревья и здания"
+      }
+    },
+    {
+      "id": "batch-03-30",
+      "originale": "IMG_7503.jpeg",
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: scheda Cozy Inns",
+      "files": [
+        {
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 176
+        },
+        {
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 69
+        },
+        {
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 229
+        },
+        {
+          "src": "assets/gallery/batch-03/g30-cozy-inns-interior-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 80
+        }
+      ],
+      "src": "../assets/gallery/batch-03/g30-cozy-inns-interior-horizontal-1450.webp",
+      "title": {
+        "es": "Cozy Inns",
+        "it": "Cozy Inns",
+        "en": "Cozy Inns",
+        "de": "Cozy Inns",
+        "fr": "Cozy Inns",
+        "ru": "Cozy Inns"
+      },
+      "alt": {
+        "es": "Interior de Cozy Inns con mesas de madera, panel de bambú iluminado y lámpara con vegetación",
+        "it": "Interno di Cozy Inns con tavoli in legno, pannello di bambù illuminato e lampadario con vegetazione",
+        "en": "Inside Cozy Inns: wooden tables, a lit bamboo panel and a chandelier trimmed with greenery",
+        "de": "Innenraum des Cozy Inns mit Holztischen, beleuchtetem Bambuspaneel und begrüntem Kronleuchter",
+        "fr": "Intérieur du Cozy Inns avec tables en bois, panneau de bambou éclairé et lustre végétalisé",
+        "ru": "Зал Cozy Inns: деревянные столы, подсвеченное бамбуковое панно и люстра с зеленью"
+      },
+      "verification": "publication_approved_by_MF_2026-12-29"
+    }
+  ]
+}

@@ -80,7 +80,7 @@ Vedere [CREDITS.md](./CREDITS.md). Suggerimenti o correzioni tramite GitHub Issu
 
 ## v0.5 · Directory gastronomica, agenda LGBTQ+ e scanner (2 novembre 2026)
 
-- **Dónde comer**: nuova pagina `comer/` con filtri per categoria, zona, ricerca, preferiti locali e otto schede con fonte; in evidenza Guadalupe Bajondillo, Guadalupe La Nogalera, Cozzy Inn Gastro Bar e ANDALUZ.
+- **Dónde comer**: nuova pagina `comer/` con filtri per categoria, zona, ricerca, preferiti locali e otto schede con fonte; in evidenza Guadalupe Bajondillo, Guadalupe La Nogalera, Cozy Inns Gastro Bar e ANDALUZ.
 - **ANDALUZ**: concept tapas con influenza italiana comunicato al progetto, menù e lancio da verificare.
 - **Bozza grafica del futuro sito**: `anteprima/`, esplicitamente `noindex`, con fotografica originale, gastronomia, Stories e agenda LGBTQ+.
 - **Agenda completa v0.5**: pagina `agenda/` ricostruita con filtri per mese e tema, 27 appuntamenti iniziali (24 LGBTQ+ e 3 culturali), 5 eventi monitorati senza date pienamente verificate, link ufficiali e aggiunta a Google Calendar.

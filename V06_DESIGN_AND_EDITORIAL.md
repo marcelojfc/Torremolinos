@@ -30,7 +30,7 @@ Implementazione in `v06.css`, caricato dopo gli stili esistenti per mantenere le
 2. **Explore** — spiagge, quartieri, cultura e persone
 3. **Local Lens** — fotografie autentiche dell'archivio TORREMOLINOS
 4. **Sound of Torremolinos** — anteprima MP3 `Next Stop: Torremolinos` di LUNE_X, avvio con Play (no autoplay sonoro)
-5. **Gastronomia** — Guadalupe Bajondillo, Guadalupe La Nogalera, Cozzy Inn Gastro Bar, ANDALUZ
+5. **Gastronomia** — Guadalupe Bajondillo, Guadalupe La Nogalera, Cozy Inns Gastro Bar, ANDALUZ
 6. **Stories** — patrimonio, La Nogalera, Pasaje Begoña, San Miguel, LUNE_X
 7. **Agenda** — eventi verificati, filtri e lista separata di date da verificare
 8. **Legal** — fonti, policy editoriali, bozze normative separate

@@ -1,7 +1,7 @@
 // TORREMOLINOS — Scoped offline cache. May be content-hashed in deployment builds.
 // Never delete caches belonging to other applications hosted on github.io.
 const CACHE_PREFIX='torremolinos-';
-const CACHE='torremolinos-v47';
+const CACHE='torremolinos-v50';
 const SCOPE_URL=new URL(self.registration.scope);
 const FILES=[
   './','./index.html','./offline.html','./locale-accessibility.js','./approved-clean-2026.js','./footer-professional-2026.js','./brand/torremolinos-logo-clean.svg','./product-v6.js','./narrative-v7.js','./luminosity-v8.js','./apple-runtime.js','./craft-runtime.js','./favicon.svg','./manifest.webmanifest','./icons/apple-touch-icon.png','./icons/icon-192.png','./icons/icon-512.png',
@@ -21,6 +21,9 @@ const FILES=[
   './assets/photos/paseo-palmeras.webp',
   './assets/photos/costa-torremolinos.webp',
   './assets/photos/paseo-centro.webp',
+  './assets/gallery/batch-03/g17-calle-san-miguel-navidad-vertical-640.webp','./assets/gallery/batch-03/g21-bajondillo-letrero-tortola-vertical-640.webp','./assets/gallery/batch-03/g26-ascensor-a-la-playa-horizontal-800.webp',
+  './assets/gallery/batch-04/g31-bodega-guerola-horizontal-800.webp','./assets/gallery/batch-04/g34-cozy-inns-cafe-horizontal-800.webp',
+  './assets/gallery/batch-05/g40-luces-avenida-palma-de-mallorca-horizontal-800.webp','./assets/gallery/batch-05/g43-pasaje-begona-cartel-vertical-640.webp','./assets/gallery/batch-05/g45-guadalupe-nogalera-fachada-horizontal-800.webp',
   './stories/','./stories/language.js','./stories/en.html','./stories/it.html','./stories/de.html','./stories/fr.html','./stories/ru.html','./agenda/', './agenda/app.js', './agenda/events.json','./home-agenda.js','./home-2027.css','./inner-2027.css','./inner-menu.js','./home-2027.js', './comer/', './comer/data.js', './comer/app.js',
   './stories/torremolinos-mucho-mas-que-sol-y-playa.html',
   './stories/torremolinos-mucho-mas-que-sol-y-playa-en.html','./stories/torremolinos-mucho-mas-que-sol-y-playa-it.html','./stories/torremolinos-mucho-mas-que-sol-y-playa-de.html','./stories/torremolinos-mucho-mas-que-sol-y-playa-fr.html','./stories/torremolinos-mucho-mas-que-sol-y-playa-ru.html',
