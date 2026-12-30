@@ -1,7 +1,7 @@
 // TORREMOLINOS — Scoped offline cache. May be content-hashed in deployment builds.
 // Never delete caches belonging to other applications hosted on github.io.
 const CACHE_PREFIX='torremolinos-';
-const CACHE='torremolinos-v49';
+const CACHE='torremolinos-v50';
 const SCOPE_URL=new URL(self.registration.scope);
 const FILES=[
   './','./index.html','./offline.html','./locale-accessibility.js','./approved-clean-2026.js','./footer-professional-2026.js','./brand/torremolinos-logo-clean.svg','./product-v6.js','./narrative-v7.js','./luminosity-v8.js','./apple-runtime.js','./craft-runtime.js','./favicon.svg','./manifest.webmanifest','./icons/apple-touch-icon.png','./icons/icon-192.png','./icons/icon-512.png',
