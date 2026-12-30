@@ -88,7 +88,7 @@ def validate():
  assert "provenance" in gallery and '"ai"' in gallery
  assert "blue-hour-ai.webp" not in home  # Home review §5 removes AI banner only.
  assert "blue-hour-ai.webp" in gallery and '"ai"' in gallery  # Preserve Gallery provenance.
- assert "palmeras-sol.webp" in home
+ assert "g40-luces-avenida-palma-de-mallorca-horizontal-800.webp" in home  # Christmas dossier photo, replaces palmeras-sol.webp (Dec 2026)
  nogalera=(ROOT/"explore/la-nogalera/data.js").read_text("utf-8")
  assert "TORREMOLINOS_NOGALERA" in nogalera and "Bodega Guerola" in nogalera
  guide=json.loads(nogalera.split("=",1)[1].rstrip().rstrip(";"))

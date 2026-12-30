@@ -1,0 +1,420 @@
+{
+  "batch": "05",
+  "status": "uploaded_not_published",
+  "date": "2026-12-30",
+  "notes": "8 soggetti scattati da MF a Torremolinos. Collegamento alle pagine in bozza, da validare con MF. Solo ritaglio, luce, conversione sRGB e compressione; EXIF rimossi.",
+  "items": [
+    {
+      "id": "batch-05-40",
+      "originale": [
+        "IMG_7523.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Home e Stories: dossier di Natale",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g40-luces-avenida-palma-de-mallorca-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 237
+        },
+        {
+          "src": "assets/gallery/batch-05/g40-luces-avenida-palma-de-mallorca-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 104
+        },
+        {
+          "src": "assets/gallery/batch-05/g40-luces-avenida-palma-de-mallorca-vertical-1144.webp",
+          "w": 1144,
+          "h": 1430,
+          "kb": 222
+        },
+        {
+          "src": "assets/gallery/batch-05/g40-luces-avenida-palma-de-mallorca-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 98
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g40-luces-avenida-palma-de-mallorca-horizontal-1450.webp",
+      "title": {
+        "es": "Navidad entre palmeras",
+        "it": "Natale tra le palme",
+        "en": "Christmas among the palms",
+        "de": "Weihnachten unter Palmen",
+        "fr": "Noël entre les palmiers",
+        "ru": "Рождество среди пальм"
+      },
+      "alt": {
+        "es": "Luces de Navidad entre palmeras en la Avenida Palma de Mallorca de Torremolinos, al anochecer",
+        "it": "Luci di Natale tra le palme in Avenida Palma de Mallorca a Torremolinos, all’imbrunire",
+        "en": "Christmas lights among palm trees on Avenida Palma de Mallorca, Torremolinos, at dusk",
+        "de": "Weihnachtsbeleuchtung zwischen Palmen in der Avenida Palma de Mallorca in Torremolinos in der Abenddämmerung",
+        "fr": "Illuminations de Noël entre les palmiers de l’Avenida Palma de Mallorca à Torremolinos, au crépuscule",
+        "ru": "Рождественские огни среди пальм на Авенида-Пальма-де-Мальорка в Торремолиносе в сумерках"
+      }
+    },
+    {
+      "id": "batch-05-41",
+      "originale": [
+        "IMG_7521.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · Stories di Natale",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g41-cintas-de-luz-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 234
+        },
+        {
+          "src": "assets/gallery/batch-05/g41-cintas-de-luz-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 127
+        },
+        {
+          "src": "assets/gallery/batch-05/g41-cintas-de-luz-vertical-1136.webp",
+          "w": 1136,
+          "h": 1420,
+          "kb": 243
+        },
+        {
+          "src": "assets/gallery/batch-05/g41-cintas-de-luz-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 119
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g41-cintas-de-luz-horizontal-1450.webp",
+      "title": {
+        "es": "Cintas de luz",
+        "it": "Nastri di luce",
+        "en": "Ribbons of light",
+        "de": "Bänder aus Licht",
+        "fr": "Rubans de lumière",
+        "ru": "Ленты света"
+      },
+      "alt": {
+        "es": "Adornos luminosos en forma de cintas doradas y blancas entre palmeras iluminadas",
+        "it": "Decorazioni luminose a forma di nastri dorati e bianchi tra palme illuminate",
+        "en": "Gold and white ribbon-shaped lights between lit palm trees",
+        "de": "Gold-weiße Lichterbänder zwischen beleuchteten Palmen",
+        "fr": "Décorations lumineuses en rubans dorés et blancs entre des palmiers illuminés",
+        "ru": "Золотые и белые световые ленты между подсвеченными пальмами"
+      }
+    },
+    {
+      "id": "batch-05-42",
+      "originale": [
+        "IMG_7532.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Gallery · Stories di Natale",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g42-calle-san-miguel-noche-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 207
+        },
+        {
+          "src": "assets/gallery/batch-05/g42-calle-san-miguel-noche-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 81
+        },
+        {
+          "src": "assets/gallery/batch-05/g42-calle-san-miguel-noche-vertical-1090.webp",
+          "w": 1090,
+          "h": 1362,
+          "kb": 179
+        },
+        {
+          "src": "assets/gallery/batch-05/g42-calle-san-miguel-noche-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 74
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g42-calle-san-miguel-noche-horizontal-1450.webp",
+      "title": {
+        "es": "Calle San Miguel de noche",
+        "it": "Calle San Miguel di notte",
+        "en": "Calle San Miguel by night",
+        "de": "Calle San Miguel bei Nacht",
+        "fr": "La Calle San Miguel la nuit",
+        "ru": "Улица Сан-Мигель ночью"
+      },
+      "alt": {
+        "es": "Luces de Navidad azules y doradas sobre la Calle San Miguel de noche",
+        "it": "Luci di Natale blu e dorate sopra Calle San Miguel di notte",
+        "en": "Blue and gold Christmas lights above Calle San Miguel at night",
+        "de": "Blau-goldene Weihnachtslichter über der Calle San Miguel bei Nacht",
+        "fr": "Lumières de Noël bleues et dorées au-dessus de la Calle San Miguel la nuit",
+        "ru": "Синие и золотые рождественские огни над улицей Сан-Мигель ночью"
+      }
+    },
+    {
+      "id": "batch-05-43",
+      "originale": [
+        "IMG_7527.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Home: card Pasaje Begoña · Gallery",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g43-pasaje-begona-cartel-horizontal-980.webp",
+          "w": 980,
+          "h": 653,
+          "kb": 72
+        },
+        {
+          "src": "assets/gallery/batch-05/g43-pasaje-begona-cartel-horizontal-800.webp",
+          "w": 800,
+          "h": 533,
+          "kb": 55
+        },
+        {
+          "src": "assets/gallery/batch-05/g43-pasaje-begona-cartel-vertical-955.webp",
+          "w": 955,
+          "h": 1194,
+          "kb": 122
+        },
+        {
+          "src": "assets/gallery/batch-05/g43-pasaje-begona-cartel-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 70
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g43-pasaje-begona-cartel-horizontal-980.webp",
+      "title": {
+        "es": "Pasaje Begoña",
+        "it": "Pasaje Begoña",
+        "en": "Pasaje Begoña",
+        "de": "Pasaje Begoña",
+        "fr": "Pasaje Begoña",
+        "ru": "Pasaje Begoña"
+      },
+      "alt": {
+        "es": "Cartel multicolor a la entrada del Pasaje Begoña",
+        "it": "Insegna multicolore all’ingresso di Pasaje Begoña",
+        "en": "Multicoloured sign at the entrance to Pasaje Begoña",
+        "de": "Buntes Schild am Eingang der Pasaje Begoña",
+        "fr": "Enseigne multicolore à l’entrée du Pasaje Begoña",
+        "ru": "Разноцветная вывеска у входа в Пасахе-Бегонья"
+      }
+    },
+    {
+      "id": "batch-05-44",
+      "originale": [
+        "IMG_7526.jpeg"
+      ],
+      "category": "district",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Riserva: sul cartello ci sono adesivi",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g44-pasaje-begona-senal-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 227
+        },
+        {
+          "src": "assets/gallery/batch-05/g44-pasaje-begona-senal-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 101
+        },
+        {
+          "src": "assets/gallery/batch-05/g44-pasaje-begona-senal-vertical-984.webp",
+          "w": 984,
+          "h": 1230,
+          "kb": 168
+        },
+        {
+          "src": "assets/gallery/batch-05/g44-pasaje-begona-senal-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 93
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g44-pasaje-begona-senal-horizontal-1450.webp",
+      "title": {
+        "es": "Hacia el Pasaje Begoña",
+        "it": "Verso Pasaje Begoña",
+        "en": "Towards Pasaje Begoña",
+        "de": "Zur Pasaje Begoña",
+        "fr": "Vers le Pasaje Begoña",
+        "ru": "К Пасахе-Бегонья"
+      },
+      "alt": {
+        "es": "Señal arcoíris hacia el Pasaje Begoña con las luces de Navidad al fondo",
+        "it": "Cartello arcobaleno per Pasaje Begoña con le luci di Natale sullo sfondo",
+        "en": "Rainbow sign to Pasaje Begoña with Christmas lights behind",
+        "de": "Regenbogenschild zur Pasaje Begoña mit Weihnachtsbeleuchtung im Hintergrund",
+        "fr": "Panneau arc-en-ciel vers le Pasaje Begoña, illuminations de Noël à l’arrière-plan",
+        "ru": "Радужный указатель к Пасахе-Бегонья на фоне рождественских огней"
+      }
+    },
+    {
+      "id": "batch-05-45",
+      "originale": [
+        "IMG_7534.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: scheda Guadalupe La Nogalera",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g45-guadalupe-nogalera-fachada-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 111
+        },
+        {
+          "src": "assets/gallery/batch-05/g45-guadalupe-nogalera-fachada-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 44
+        },
+        {
+          "src": "assets/gallery/batch-05/g45-guadalupe-nogalera-fachada-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 165
+        },
+        {
+          "src": "assets/gallery/batch-05/g45-guadalupe-nogalera-fachada-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 61
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g45-guadalupe-nogalera-fachada-horizontal-1450.webp",
+      "title": {
+        "es": "Italian Pizza e Pasta Guadalupe",
+        "it": "Italian Pizza e Pasta Guadalupe",
+        "en": "Italian Pizza e Pasta Guadalupe",
+        "de": "Italian Pizza e Pasta Guadalupe",
+        "fr": "Italian Pizza e Pasta Guadalupe",
+        "ru": "Italian Pizza e Pasta Guadalupe"
+      },
+      "alt": {
+        "es": "Rótulo iluminado de Italian Pizza e Pasta Guadalupe sobre la terraza, de noche",
+        "it": "Insegna illuminata di Italian Pizza e Pasta Guadalupe sopra la terrazza, di notte",
+        "en": "Lit sign of Italian Pizza e Pasta Guadalupe above its terrace at night",
+        "de": "Beleuchtetes Schild von Italian Pizza e Pasta Guadalupe über der Terrasse bei Nacht",
+        "fr": "Enseigne éclairée d’Italian Pizza e Pasta Guadalupe au-dessus de la terrasse, la nuit",
+        "ru": "Светящаяся вывеска Italian Pizza e Pasta Guadalupe над террасой ночью"
+      }
+    },
+    {
+      "id": "batch-05-46",
+      "originale": [
+        "IMG_7535.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare · Gallery",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g46-guadalupe-nogalera-terraza-vertical-960.webp",
+          "w": 960,
+          "h": 1200,
+          "kb": 118
+        },
+        {
+          "src": "assets/gallery/batch-05/g46-guadalupe-nogalera-terraza-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 63
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g46-guadalupe-nogalera-terraza-vertical-960.webp",
+      "title": {
+        "es": "La terraza de Guadalupe",
+        "it": "La terrazza di Guadalupe",
+        "en": "The Guadalupe terrace",
+        "de": "Die Terrasse des Guadalupe",
+        "fr": "La terrasse de Guadalupe",
+        "ru": "Терраса Guadalupe"
+      },
+      "alt": {
+        "es": "Terraza cubierta de Guadalupe con lámparas de fibra y guirnaldas de luces",
+        "it": "Terrazza coperta di Guadalupe con lampade in fibra e fili di luci",
+        "en": "Guadalupe’s covered terrace with fibre lamps and string lights",
+        "de": "Überdachte Terrasse des Guadalupe mit Faserlampen und Lichterketten",
+        "fr": "Terrasse couverte de Guadalupe avec lampes en fibre et guirlandes lumineuses",
+        "ru": "Крытая терраса Guadalupe с плетёными лампами и гирляндами"
+      }
+    },
+    {
+      "id": "batch-05-47",
+      "originale": [
+        "IMG_7536.jpeg"
+      ],
+      "category": "food",
+      "provenance": "user_photo",
+      "publicationStatus": "pending_review",
+      "destinazione": "Mangiare: interno, con il consenso del locale",
+      "files": [
+        {
+          "src": "assets/gallery/batch-05/g47-guadalupe-nogalera-sala-horizontal-1450.webp",
+          "w": 1450,
+          "h": 967,
+          "kb": 182
+        },
+        {
+          "src": "assets/gallery/batch-05/g47-guadalupe-nogalera-sala-horizontal-800.webp",
+          "w": 800,
+          "h": 534,
+          "kb": 75
+        },
+        {
+          "src": "assets/gallery/batch-05/g47-guadalupe-nogalera-sala-vertical-1200.webp",
+          "w": 1200,
+          "h": 1500,
+          "kb": 227
+        },
+        {
+          "src": "assets/gallery/batch-05/g47-guadalupe-nogalera-sala-vertical-640.webp",
+          "w": 640,
+          "h": 800,
+          "kb": 84
+        }
+      ],
+      "src": "../assets/gallery/batch-05/g47-guadalupe-nogalera-sala-horizontal-1450.webp",
+      "title": {
+        "es": "La sala de Guadalupe",
+        "it": "La sala di Guadalupe",
+        "en": "The Guadalupe dining room",
+        "de": "Der Gastraum des Guadalupe",
+        "fr": "La salle de Guadalupe",
+        "ru": "Зал Guadalupe"
+      },
+      "alt": {
+        "es": "Sala de Guadalupe con mesas de madera, lámparas trenzadas y luz violeta",
+        "it": "Sala di Guadalupe con tavoli in legno, lampade intrecciate e luce viola",
+        "en": "Guadalupe’s dining room with wooden tables, woven lamps and violet light",
+        "de": "Gastraum des Guadalupe mit Holztischen, geflochtenen Lampen und violettem Licht",
+        "fr": "Salle de Guadalupe avec tables en bois, lampes tressées et lumière violette",
+        "ru": "Зал Guadalupe: деревянные столы, плетёные лампы и фиолетовый свет"
+      }
+    }
+  ]
+}
